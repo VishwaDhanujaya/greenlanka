@@ -1,0 +1,15 @@
+{
+  "name": "greenlanka",
+  "version": "1.0.0",
+  "description": "Green Lanka - Largest Root Balled Tree Supplier in Sri Lanka",
+  "main": "index.php",
+  "scripts": {
+    "dev": "tailwindcss -i ./assets/src/input.css -o ./assets/css/style.css --watch",
+    "build": "tailwindcss -i ./assets/src/input.css -o ./assets/css/style.css --minify"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.1",
+    "autoprefixer": "^10.4.19",
+    "postcss": "^8.4.38"
+  }
+}
