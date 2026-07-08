@@ -257,7 +257,7 @@ include 'includes/navbar.php';
                 </div>
 
                 <div class="flex-shrink-0 w-full lg:w-auto flex justify-center">
-                    <a href="contact.php" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 border border-brand-gold bg-brand-gold hover:bg-white hover:text-brand-dark hover:border-white text-brand-dark font-bold text-xs tracking-widest uppercase rounded-full shadow-xl transition-all duration-300 transform hover:-translate-y-0.5">
+                    <a href="contact" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 border border-brand-gold bg-brand-gold hover:bg-white hover:text-brand-dark hover:border-white text-brand-dark font-bold text-xs tracking-widest uppercase rounded-full shadow-xl transition-all duration-300 transform hover:-translate-y-0.5">
                         <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25"/></svg>
                         <span>Discover More</span>
                     </a>
@@ -281,8 +281,7 @@ include 'includes/navbar.php';
                              <!-- Product Card 1: Fruit Trees -->
                 <div class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-2xl hover:-translate-y-1.5 border border-gray-100 transition-all duration-500">
                     <div class="relative h-64 overflow-hidden bg-gray-100">
-                        <img src="https://images.unsplash.com/photo-1615485290382-441e4d049cb5?w=500&auto=format&fit=crop&q=80" alt="Fruit Trees" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-out">
-                        <div class="absolute top-4 left-4 bg-brand-gold text-brand-dark text-[9px] font-extrabold px-3 py-1.5 uppercase tracking-widest rounded-md shadow-md">HOT</div>
+                        <img src="assets/images/home/fruit_trees.jpg" alt="Fruit Trees" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-out">
                     </div>
                     <div class="p-6 text-left space-y-2">
                         <span class="text-brand-accent text-[10px] font-bold uppercase tracking-widest block">Home Nursery</span>
@@ -294,7 +293,7 @@ include 'includes/navbar.php';
                 <!-- Product Card 2: Bamboo -->
                 <div class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-2xl hover:-translate-y-1.5 border border-gray-100 transition-all duration-500">
                     <div class="relative h-64 overflow-hidden bg-gray-100">
-                        <img src="https://images.unsplash.com/photo-1563200789-0c6861536b33?w=500&auto=format&fit=crop&q=80" alt="Bamboo" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-out">
+                        <img src="assets/images/home/bamboo.jpg" alt="Bamboo" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-out">
                     </div>
                     <div class="p-6 text-left space-y-2">
                         <span class="text-brand-accent text-[10px] font-bold uppercase tracking-widest block">Screening</span>
@@ -306,7 +305,7 @@ include 'includes/navbar.php';
                 <!-- Product Card 3: Nursery Plants -->
                 <div class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-2xl hover:-translate-y-1.5 border border-gray-100 transition-all duration-500">
                     <div class="relative h-64 overflow-hidden bg-gray-100">
-                        <img src="assets/images/products/nursery_plants.jpg" alt="Nursery Plants" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-out">
+                        <img src="assets/images/home/nursery_plants.jpg" alt="Nursery Plants" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-out">
                     </div>
                     <div class="p-6 text-left space-y-2">
                         <span class="text-brand-accent text-[10px] font-bold uppercase tracking-widest block">Foliage</span>
@@ -318,8 +317,7 @@ include 'includes/navbar.php';
                 <!-- Product Card 4: Root Balled Trees -->
                 <div class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-2xl hover:-translate-y-1.5 border border-gray-100 transition-all duration-500">
                     <div class="relative h-64 overflow-hidden bg-gray-100">
-                        <img src="assets/images/about/about_plantation.png" alt="Root Balled Trees" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-out">
-                        <div class="absolute top-4 left-4 bg-brand-primary text-white text-[9px] font-extrabold px-3 py-1.5 uppercase tracking-widest rounded-md shadow-md">SIGNATURE</div>
+                        <img src="assets/images/home/root%20balled%20trees.jpg" alt="Root Badded Trees" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-out">
                     </div>
                     <div class="p-6 text-left space-y-2">
                         <span class="text-brand-accent text-[10px] font-bold uppercase tracking-widest block">Specimen Trees</span>
@@ -333,7 +331,7 @@ include 'includes/navbar.php';
     </section>
 
     <!-- Section: Recent Projects -->
-    <section id="projects" class="py-24 bg-[#f9fbf9] border-t border-gray-100 overflow-hidden relative">
+    <section id="projects" x-data="{ open: false, activeImage: '' }" class="py-24 bg-[#f9fbf9] border-t border-gray-100 overflow-hidden relative">
         <!-- Background circular blur element -->
         <div class="absolute -left-32 top-1/2 -translate-y-1/2 w-96 h-96 bg-brand-subtle/30 rounded-full filter blur-3xl pointer-events-none"></div>
         <div class="absolute -right-32 top-0 w-96 h-96 bg-brand-light/40 rounded-full filter blur-3xl pointer-events-none"></div>
@@ -362,7 +360,7 @@ include 'includes/navbar.php';
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
                 
                 <!-- Project 1: Watergarden -->
-                <div class="group relative rounded-2xl overflow-hidden shadow-lg h-[420px] border border-gray-200/20 hover:shadow-2xl transition-all duration-500 cursor-pointer transform hover:-translate-y-1.5">
+                <div @click="activeImage = 'assets/images/projects/watergarden_sigiriya.jpg'; open = true" class="group relative rounded-2xl overflow-hidden shadow-lg h-[420px] border border-gray-200/20 hover:shadow-2xl transition-all duration-500 cursor-pointer transform hover:-translate-y-1.5">
                     <img src="assets/images/projects/watergarden_sigiriya.jpg" alt="Water Garden Sigiriya" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-out">
                     <div class="absolute inset-0 bg-gradient-to-t from-brand-dark/95 via-brand-dark/45 to-transparent"></div>
                     <div class="absolute bottom-6 left-6 right-6 text-left flex items-end justify-between gap-4">
@@ -378,7 +376,7 @@ include 'includes/navbar.php';
                 </div>
 
                 <!-- Project 2: Anilana Nilaveli -->
-                <div class="group relative rounded-2xl overflow-hidden shadow-lg h-[420px] border border-gray-200/20 hover:shadow-2xl transition-all duration-500 cursor-pointer transform hover:-translate-y-1.5">
+                <div @click="activeImage = 'assets/images/projects/nilaweli.jpg'; open = true" class="group relative rounded-2xl overflow-hidden shadow-lg h-[420px] border border-gray-200/20 hover:shadow-2xl transition-all duration-500 cursor-pointer transform hover:-translate-y-1.5">
                     <img src="assets/images/projects/nilaweli.jpg" alt="Anilana Nilaveli resort garden" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-out">
                     <div class="absolute inset-0 bg-gradient-to-t from-brand-dark/95 via-brand-dark/45 to-transparent"></div>
                     <div class="absolute bottom-6 left-6 right-6 text-left flex items-end justify-between gap-4">
@@ -394,7 +392,7 @@ include 'includes/navbar.php';
                 </div>
 
                 <!-- Project 3: Port City -->
-                <div class="group relative rounded-2xl overflow-hidden shadow-lg h-[420px] border border-gray-200/20 hover:shadow-2xl transition-all duration-500 cursor-pointer transform hover:-translate-y-1.5">
+                <div @click="activeImage = 'assets/images/projects/port_city.jpg'; open = true" class="group relative rounded-2xl overflow-hidden shadow-lg h-[420px] border border-gray-200/20 hover:shadow-2xl transition-all duration-500 cursor-pointer transform hover:-translate-y-1.5">
                     <img src="assets/images/projects/port_city.jpg" alt="Port City Colombo park development" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-out">
                     <div class="absolute inset-0 bg-gradient-to-t from-brand-dark/95 via-brand-dark/45 to-transparent"></div>
                     <div class="absolute bottom-6 left-6 right-6 text-left flex items-end justify-between gap-4">
@@ -411,11 +409,48 @@ include 'includes/navbar.php';
 
             </div>
         </div>
+
+        <!-- Lightbox Modal -->
+        <div x-show="open" 
+             x-transition:enter="transition ease-out duration-300"
+             x-transition:enter-start="opacity-0"
+             x-transition:enter-end="opacity-100"
+             x-transition:leave="transition ease-in duration-200"
+             x-transition:leave-start="opacity-100"
+             x-transition:leave-end="opacity-0"
+             @keydown.escape.window="open = false"
+             class="fixed inset-0 z-[100] flex items-center justify-center bg-black/90 p-4 sm:p-8 backdrop-blur-sm"
+             style="display: none;">
+            
+            <!-- Close button -->
+            <button @click="open = false" class="absolute top-6 right-6 text-white/70 hover:text-white transition-colors duration-200 z-50 bg-white/10 hover:bg-white/20 p-2.5 rounded-full focus:outline-none" aria-label="Close modal">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+            </button>
+
+            <!-- Backdrop clickable area -->
+            <div class="absolute inset-0 z-0" @click="open = false"></div>
+
+            <!-- Modal Content (Image) -->
+            <div class="relative z-10 max-w-5xl max-h-[85vh] overflow-hidden flex items-center justify-center"
+                 x-show="open"
+                 x-transition:enter="transition ease-out duration-300 transform"
+                 x-transition:enter-start="scale-95 opacity-0"
+                 x-transition:enter-end="scale-100 opacity-100"
+                 x-transition:leave="transition ease-in duration-200 transform"
+                 x-transition:leave-start="scale-100 opacity-100"
+                 x-transition:leave-end="scale-95 opacity-0">
+                <img :src="activeImage" alt="Full screen preview" class="max-w-full max-h-[85vh] object-contain rounded-xl shadow-2xl border border-white/10">
+            </div>
+        </div>
     </section>
 
     <!-- Section: Services Gallery -->
-    <section id="gallery" class="py-24 bg-white border-t border-gray-100">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+    <section id="gallery" x-data="{ open: false, activeImage: '' }" class="py-24 bg-gradient-to-b from-[#f9fbf9] to-white border-t border-gray-100 relative overflow-hidden">
+        <!-- Ambient decorative glow elements -->
+        <div class="absolute -right-48 top-1/4 w-96 h-96 bg-brand-subtle/40 rounded-full filter blur-3xl pointer-events-none"></div>
+        <div class="absolute -left-48 bottom-1/4 w-96 h-96 bg-brand-light/50 rounded-full filter blur-3xl pointer-events-none"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
             
             <div class="mb-16">
                 <span class="text-xs font-bold tracking-[0.25em] text-brand-accent uppercase block">OUR GALLERY</span>
@@ -423,87 +458,72 @@ include 'includes/navbar.php';
                 <img src="assets/images/common/separator.png" alt="separator" class="h-auto w-20 mx-auto mt-4 object-contain">
             </div>
 
-            <!-- Gallery 6-item 3-column grid -->
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-                
-                <!-- Gallery Item 1 -->
-                <div class="group relative rounded-2xl overflow-hidden shadow-lg h-72 md:h-80 border border-gray-100/50 hover:shadow-2xl transition-all duration-500 cursor-pointer">
-                    <img src="https://images.unsplash.com/photo-1503387762-592dedb8c310?w=500&auto=format&fit=crop&q=80" alt="Landscape drafting and planning" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-out">
-                    <div class="absolute inset-0 bg-brand-dark/20 group-hover:bg-brand-dark/85 transition-all duration-350 flex flex-col justify-between p-5">
-                        <span class="text-white/40 font-display text-2xl font-bold tracking-widest self-end opacity-60 group-hover:opacity-100 transition-opacity duration-300">01</span>
-                        <div class="text-left transform translate-y-6 group-hover:translate-y-0 transition-transform duration-500 ease-out">
-                            <span class="text-brand-gold text-[10px] font-bold uppercase tracking-wider block">Planning</span>
-                            <h4 class="text-white font-bold text-sm md:text-base uppercase tracking-widest font-display mt-1">Concept Design</h4>
-                            <p class="text-[10px] sm:text-xs text-gray-300 font-light leading-relaxed mt-2 opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100">Landscape drafting and layout architectural planning.</p>
-                        </div>
-                    </div>
+            <!-- Bento Grid 5-item collage (Clean image showcase, no text overlays) -->
+            <div class="grid grid-cols-1 sm:grid-cols-6 gap-6 max-w-6xl mx-auto mt-16">
+                 
+                 <!-- Gallery Item 1: Service 1 (Large Featured) -->
+                <div @click="activeImage = 'assets/images/home/services-1.jpg'; open = true" class="sm:col-span-3 sm:row-span-2 group relative rounded-[32px] overflow-hidden shadow-md hover:shadow-[0_20px_50px_rgba(44,94,59,0.15)] h-80 sm:h-full border-2 border-transparent hover:border-brand-gold/40 transition-all duration-500 cursor-pointer bg-gray-50 before:absolute before:inset-0 before:-translate-x-full hover:before:translate-x-full before:bg-gradient-to-r before:from-transparent before:via-white/30 before:to-transparent before:transition-transform before:duration-1000 before:z-10">
+                    <img src="assets/images/home/services-1.jpg" alt="Greenlanka Service 1" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-700 ease-out">
+                    <div class="absolute inset-0 bg-gradient-to-t from-brand-dark/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-0"></div>
                 </div>
 
-                <!-- Gallery Item 2 -->
-                <div class="group relative rounded-2xl overflow-hidden shadow-lg h-72 md:h-80 border border-gray-100/50 hover:shadow-2xl transition-all duration-500 cursor-pointer">
-                    <img src="https://images.unsplash.com/photo-1558905617-154569a047d3?w=500&auto=format&fit=crop&q=80" alt="Hedge trimming" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-out">
-                    <div class="absolute inset-0 bg-brand-dark/20 group-hover:bg-brand-dark/85 transition-all duration-350 flex flex-col justify-between p-5">
-                        <span class="text-white/40 font-display text-2xl font-bold tracking-widest self-end opacity-60 group-hover:opacity-100 transition-opacity duration-300">02</span>
-                        <div class="text-left transform translate-y-6 group-hover:translate-y-0 transition-transform duration-500 ease-out">
-                            <span class="text-brand-gold text-[10px] font-bold uppercase tracking-wider block">Pruning</span>
-                            <h4 class="text-white font-bold text-sm md:text-base uppercase tracking-widest font-display mt-1">Shrub Trimming</h4>
-                            <p class="text-[10px] sm:text-xs text-gray-300 font-light leading-relaxed mt-2 opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100">Expert trimming and hedging for manicured shapes.</p>
-                        </div>
-                    </div>
+                 <!-- Gallery Item 2: Service 2 -->
+                <div @click="activeImage = 'assets/images/home/services-2.jpg'; open = true" class="sm:col-span-3 group relative rounded-[32px] overflow-hidden shadow-md hover:shadow-[0_20px_50px_rgba(44,94,59,0.15)] h-72 sm:h-[260px] border-2 border-transparent hover:border-brand-gold/40 transition-all duration-500 cursor-pointer bg-gray-50 before:absolute before:inset-0 before:-translate-x-full hover:before:translate-x-full before:bg-gradient-to-r before:from-transparent before:via-white/30 before:to-transparent before:transition-transform before:duration-1000 before:z-10">
+                    <img src="assets/images/home/services-2.jpg" alt="Greenlanka Service 2" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-700 ease-out">
+                    <div class="absolute inset-0 bg-gradient-to-t from-brand-dark/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-0"></div>
                 </div>
 
-                <!-- Gallery Item 3 -->
-                <div class="group relative rounded-2xl overflow-hidden shadow-lg h-72 md:h-80 border border-gray-100/50 hover:shadow-2xl transition-all duration-500 cursor-pointer">
-                    <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=500&auto=format&fit=crop&q=80" alt="Green plants nursery" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-out">
-                    <div class="absolute inset-0 bg-brand-dark/20 group-hover:bg-brand-dark/85 transition-all duration-350 flex flex-col justify-between p-5">
-                        <span class="text-white/40 font-display text-2xl font-bold tracking-widest self-end opacity-60 group-hover:opacity-100 transition-opacity duration-300">03</span>
-                        <div class="text-left transform translate-y-6 group-hover:translate-y-0 transition-transform duration-500 ease-out">
-                            <span class="text-brand-gold text-[10px] font-bold uppercase tracking-wider block">Preparation</span>
-                            <h4 class="text-white font-bold text-sm md:text-base uppercase tracking-widest font-display mt-1">Acclimatizing</h4>
-                            <p class="text-[10px] sm:text-xs text-gray-300 font-light leading-relaxed mt-2 opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100">Nurturing and preparation under controlled nursery conditions.</p>
-                        </div>
-                    </div>
+                 <!-- Gallery Item 3: Service 3 -->
+                <div @click="activeImage = 'assets/images/home/services-3.jpg'; open = true" class="sm:col-span-2 lg:col-span-1 group relative rounded-[32px] overflow-hidden shadow-md hover:shadow-[0_20px_50px_rgba(44,94,59,0.15)] h-72 sm:h-[260px] border-2 border-transparent hover:border-brand-gold/40 transition-all duration-500 cursor-pointer bg-gray-50 before:absolute before:inset-0 before:-translate-x-full hover:before:translate-x-full before:bg-gradient-to-r before:from-transparent before:via-white/30 before:to-transparent before:transition-transform before:duration-1000 before:z-10">
+                    <img src="assets/images/home/services-3.jpg" alt="Greenlanka Service 3" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-700 ease-out">
+                    <div class="absolute inset-0 bg-gradient-to-t from-brand-dark/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-0"></div>
                 </div>
 
-                <!-- Gallery Item 4 -->
-                <div class="group relative rounded-2xl overflow-hidden shadow-lg h-72 md:h-80 border border-gray-100/50 hover:shadow-2xl transition-all duration-500 cursor-pointer">
-                    <img src="https://images.unsplash.com/photo-1592417817098-8f3d6eb19675?w=500&auto=format&fit=crop&q=80" alt="Planting root-balled specimen" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-out">
-                    <div class="absolute inset-0 bg-brand-dark/20 group-hover:bg-brand-dark/85 transition-all duration-350 flex flex-col justify-between p-5">
-                        <span class="text-white/40 font-display text-2xl font-bold tracking-widest self-end opacity-60 group-hover:opacity-100 transition-opacity duration-300">04</span>
-                        <div class="text-left transform translate-y-6 group-hover:translate-y-0 transition-transform duration-500 ease-out">
-                            <span class="text-brand-gold text-[10px] font-bold uppercase tracking-wider block">Installation</span>
-                            <h4 class="text-white font-bold text-sm md:text-base uppercase tracking-widest font-display mt-1">Specimen Placement</h4>
-                            <p class="text-[10px] sm:text-xs text-gray-300 font-light leading-relaxed mt-2 opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100">Professional root-balled tree delivery and anchoring.</p>
-                        </div>
-                    </div>
+                 <!-- Gallery Item 4: Service 4 -->
+                <div @click="activeImage = 'assets/images/home/services-4.jpg'; open = true" class="sm:col-span-2 lg:col-span-1 group relative rounded-[32px] overflow-hidden shadow-md hover:shadow-[0_20px_50px_rgba(44,94,59,0.15)] h-72 sm:h-[260px] border-2 border-transparent hover:border-brand-gold/40 transition-all duration-500 cursor-pointer bg-gray-50 before:absolute before:inset-0 before:-translate-x-full hover:before:translate-x-full before:bg-gradient-to-r before:from-transparent before:via-white/30 before:to-transparent before:transition-transform before:duration-1000 before:z-10">
+                    <img src="assets/images/home/services-4.jpg" alt="Greenlanka Service 4" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-700 ease-out">
+                    <div class="absolute inset-0 bg-gradient-to-t from-brand-dark/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-0"></div>
                 </div>
 
-                <!-- Gallery Item 5 -->
-                <div class="group relative rounded-2xl overflow-hidden shadow-lg h-72 md:h-80 border border-gray-100/50 hover:shadow-2xl transition-all duration-500 cursor-pointer">
-                    <img src="https://images.unsplash.com/photo-1557429287-b2e26467fc2b?w=500&auto=format&fit=crop&q=80" alt="Watering luxury lawn" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-out">
-                    <div class="absolute inset-0 bg-brand-dark/20 group-hover:bg-brand-dark/85 transition-all duration-350 flex flex-col justify-between p-5">
-                        <span class="text-white/40 font-display text-2xl font-bold tracking-widest self-end opacity-60 group-hover:opacity-100 transition-opacity duration-300">05</span>
-                        <div class="text-left transform translate-y-6 group-hover:translate-y-0 transition-transform duration-500 ease-out">
-                            <span class="text-brand-gold text-[10px] font-bold uppercase tracking-wider block">Maintenance</span>
-                            <h4 class="text-white font-bold text-sm md:text-base uppercase tracking-widest font-display mt-1">Lawn Care</h4>
-                            <p class="text-[10px] sm:text-xs text-gray-300 font-light leading-relaxed mt-2 opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100">Premium luxury turfing, watering, and ongoing maintenance.</p>
-                        </div>
-                    </div>
+                 <!-- Gallery Item 5: Service 5 -->
+                <div @click="activeImage = 'assets/images/home/services-05-min.jpg'; open = true" class="sm:col-span-2 lg:col-span-1 group relative rounded-[32px] overflow-hidden shadow-md hover:shadow-[0_20px_50px_rgba(44,94,59,0.15)] h-72 sm:h-[260px] border-2 border-transparent hover:border-brand-gold/40 transition-all duration-500 cursor-pointer bg-gray-50 before:absolute before:inset-0 before:-translate-x-full hover:before:translate-x-full before:bg-gradient-to-r before:from-transparent before:via-white/30 before:to-transparent before:transition-transform before:duration-1000 before:z-10">
+                    <img src="assets/images/home/services-05-min.jpg" alt="Greenlanka Service 5" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-700 ease-out">
+                    <div class="absolute inset-0 bg-gradient-to-t from-brand-dark/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-0"></div>
                 </div>
 
-                <!-- Gallery Item 6 -->
-                <div class="group relative rounded-2xl overflow-hidden shadow-lg h-72 md:h-80 border border-gray-100/50 hover:shadow-2xl transition-all duration-500 cursor-pointer">
-                    <img src="https://images.unsplash.com/photo-1598902108854-10e335adac99?w=500&auto=format&fit=crop&q=80" alt="Smart garden irrigation" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-out">
-                    <div class="absolute inset-0 bg-brand-dark/20 group-hover:bg-brand-dark/85 transition-all duration-350 flex flex-col justify-between p-5">
-                        <span class="text-white/40 font-display text-2xl font-bold tracking-widest self-end opacity-60 group-hover:opacity-100 transition-opacity duration-300">06</span>
-                        <div class="text-left transform translate-y-6 group-hover:translate-y-0 transition-transform duration-500 ease-out">
-                            <span class="text-brand-gold text-[10px] font-bold uppercase tracking-wider block">Irrigation</span>
-                            <h4 class="text-white font-bold text-sm md:text-base uppercase tracking-widest font-display mt-1">Smart Watering</h4>
-                            <p class="text-[10px] sm:text-xs text-gray-300 font-light leading-relaxed mt-2 opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100">Automated drip and spray irrigation installations for year-round health.</p>
-                        </div>
-                    </div>
-                </div>
+            </div>
+        </div>
 
+        <!-- Lightbox Modal -->
+        <div x-show="open" 
+             x-transition:enter="transition ease-out duration-300"
+             x-transition:enter-start="opacity-0"
+             x-transition:enter-end="opacity-100"
+             x-transition:leave="transition ease-in duration-200"
+             x-transition:leave-start="opacity-100"
+             x-transition:leave-end="opacity-0"
+             @keydown.escape.window="open = false"
+             class="fixed inset-0 z-[100] flex items-center justify-center bg-black/90 p-4 sm:p-8 backdrop-blur-sm"
+             style="display: none;">
+            
+            <!-- Close button -->
+            <button @click="open = false" class="absolute top-6 right-6 text-white/70 hover:text-white transition-colors duration-200 z-50 bg-white/10 hover:bg-white/20 p-2.5 rounded-full focus:outline-none" aria-label="Close modal">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+            </button>
+
+            <!-- Backdrop clickable area -->
+            <div class="absolute inset-0 z-0" @click="open = false"></div>
+
+            <!-- Modal Content (Image) -->
+            <div class="relative z-10 max-w-5xl max-h-[85vh] overflow-hidden flex items-center justify-center"
+                 x-show="open"
+                 x-transition:enter="transition ease-out duration-300 transform"
+                 x-transition:enter-start="scale-95 opacity-0"
+                 x-transition:enter-end="scale-100 opacity-100"
+                 x-transition:leave="transition ease-in duration-200 transform"
+                 x-transition:leave-start="scale-100 opacity-100"
+                 x-transition:leave-end="scale-95 opacity-0">
+                <img :src="activeImage" alt="Full screen preview" class="max-w-full max-h-[85vh] object-contain rounded-xl shadow-2xl border border-white/10">
             </div>
         </div>
     </section>

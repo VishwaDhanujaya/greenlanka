@@ -24,14 +24,9 @@ include 'includes/subhero.php';
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
                 
                 <!-- Left Column (Brand Logo Container) -->
-                <div class="lg:col-span-5 relative flex justify-center">
-                    <div class="absolute -inset-4 bg-brand-light rounded-2xl transform rotate-2 z-0 border border-brand-primary/10 shadow-lg"></div>
-                    <div class="absolute -inset-2 border-2 border-brand-gold/30 rounded-2xl transform -rotate-1 z-0 pointer-events-none"></div>
-                    
-                    <div class="relative z-10 bg-[#f5f2e9]/50 p-8 rounded-2xl shadow-2xl border border-white flex flex-col items-center justify-center min-h-[300px] w-full">
-                        <img src="assets/images/common/logo.jpg" alt="Greenlanka Logo" class="h-28 sm:h-36 object-contain rounded-lg p-2 bg-white shadow-inner mb-4">
-                        <span class="text-xl font-bold font-display tracking-[0.2em] text-brand-dark uppercase">Greenlanka</span>
-                        <img src="assets/images/common/separator.png" alt="separator" class="h-auto w-20 mt-3 object-contain">
+                <div class="lg:col-span-5 flex justify-center items-center">
+                    <div class="bg-white rounded-3xl shadow-xl hover:shadow-2xl border border-gray-100 p-8 flex items-center justify-center transition-all duration-500 w-full max-w-sm aspect-square">
+                        <img src="assets/images/common/greenlanka_agri.png" alt="Greenlanka Agri & Horticulture" class="w-full h-full object-contain transform hover:scale-105 transition-transform duration-500">
                     </div>
                 </div>
 
@@ -77,14 +72,10 @@ include 'includes/subhero.php';
                 </div>
 
                 <!-- Card 3: Experience Green Badge -->
-                <div class="bg-gradient-to-br from-brand-primary to-brand-dark text-white rounded-2xl p-8 flex flex-col justify-center items-center text-center relative overflow-hidden border border-brand-gold/20 shadow-xl hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-1">
-                    <!-- Background leaf pattern -->
-                    <div class="absolute inset-0 opacity-[0.04] pointer-events-none transform scale-125">
-                        <svg class="w-full h-full text-white" fill="currentColor" viewBox="0 0 24 24">
-                            <path d="M12 3v18M3 12h18"/>
-                        </svg>
-                    </div>
-                    <div class="relative z-10 space-y-3">
+                <div class="relative text-white rounded-2xl h-72 flex flex-col justify-center items-center text-center overflow-hidden border border-brand-gold/20 shadow-xl hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-1 bg-brand-dark">
+                    <!-- Background Image with lowered opacity -->
+                    <img src="assets/images/about/our_strength.jpg" alt="Agriculture background" class="absolute inset-0 w-full h-full object-cover opacity-20 z-0">
+                    <div class="relative z-10 space-y-3 p-8">
                         <span class="text-brand-gold font-bold tracking-[0.2em] text-xs uppercase block">SINCE 1999</span>
                         <h3 class="font-display font-bold text-3xl sm:text-4xl text-brand-light leading-tight">
                             WE'VE 25 YEARS
@@ -123,7 +114,7 @@ include 'includes/subhero.php';
                     <h3 class="font-display font-bold text-2.5xl text-brand-dark uppercase tracking-wider block">MISSION</h3>
                     <img src="assets/images/common/separator.png" alt="separator" class="h-auto w-16 object-contain">
                     <p class="text-sm text-gray-600 font-light leading-relaxed italic pt-2">
-                        &ldquo;Our vision is to become most sought after Outdoor Spaces Company in Middle East & South Asia regions&rdquo;
+                        &ldquo;Our mission is to deliver exceptional landscaping services and high-quality export-compliant plants, fostering greener environments where communities and nature can thrive together&rdquo;
                     </p>
                 </div>
 

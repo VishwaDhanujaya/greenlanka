@@ -9,7 +9,7 @@
             <?php echo isset($subheroTitle) ? $subheroTitle : 'About Us'; ?>
         </h1>
         <div class="flex items-center justify-center gap-2 text-xs sm:text-sm text-brand-light/80 font-medium uppercase tracking-wider">
-            <a href="index.php" class="hover:text-brand-gold transition-colors duration-200">Home</a>
+            <a href="./" class="hover:text-brand-gold transition-colors duration-200">Home</a>
             <span class="text-white/40">/</span>
             <span class="text-brand-gold"><?php echo isset($subheroBreadcrumb) ? $subheroBreadcrumb : 'About Us'; ?></span>
         </div>

@@ -35,7 +35,7 @@ include 'includes/subhero.php';
     </section>
 
     <!-- Projects Grid Section -->
-    <section class="py-16">
+    <section class="py-16" x-data="{ open: false, activeImage: '' }">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
                 
@@ -107,7 +107,7 @@ include 'includes/subhero.php';
                 ?>
                 
                 <!-- Project Card -->
-                <div class="group relative rounded-2xl overflow-hidden shadow-md h-80 sm:h-[420px] border border-gray-200/20 hover:shadow-2xl transition-all duration-500 cursor-pointer transform hover:-translate-y-1">
+                <div @click="activeImage = '<?php echo $project['image']; ?>'; open = true" class="group relative rounded-2xl overflow-hidden shadow-md h-80 sm:h-[420px] border border-gray-200/20 hover:shadow-2xl transition-all duration-500 cursor-pointer transform hover:-translate-y-1">
                     <img src="<?php echo $project['image']; ?>" alt="<?php echo $project['subtitle']; ?>" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-out">
                     
                     <!-- Gradient Overlay -->
@@ -136,6 +136,39 @@ include 'includes/subhero.php';
 
                 <?php endforeach; ?>
 
+            </div>
+        </div>
+
+        <!-- Lightbox Modal -->
+        <div x-show="open" 
+             x-transition:enter="transition ease-out duration-300"
+             x-transition:enter-start="opacity-0"
+             x-transition:enter-end="opacity-100"
+             x-transition:leave="transition ease-in duration-200"
+             x-transition:leave-start="opacity-100"
+             x-transition:leave-end="opacity-0"
+             @keydown.escape.window="open = false"
+             class="fixed inset-0 z-[100] flex items-center justify-center bg-black/90 p-4 sm:p-8 backdrop-blur-sm"
+             style="display: none;">
+            
+            <!-- Close button -->
+            <button @click="open = false" class="absolute top-6 right-6 text-white/70 hover:text-white transition-colors duration-200 z-50 bg-white/10 hover:bg-white/20 p-2.5 rounded-full focus:outline-none" aria-label="Close modal">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+            </button>
+
+            <!-- Backdrop clickable area -->
+            <div class="absolute inset-0 z-0" @click="open = false"></div>
+
+            <!-- Modal Content (Image) -->
+            <div class="relative z-10 max-w-5xl max-h-[85vh] overflow-hidden flex items-center justify-center"
+                 x-show="open"
+                 x-transition:enter="transition ease-out duration-300 transform"
+                 x-transition:enter-start="scale-95 opacity-0"
+                 x-transition:enter-end="scale-100 opacity-100"
+                 x-transition:leave="transition ease-in duration-200 transform"
+                 x-transition:leave-start="scale-100 opacity-100"
+                 x-transition:leave-end="scale-95 opacity-0">
+                <img :src="activeImage" alt="Full screen preview" class="max-w-full max-h-[85vh] object-contain rounded-xl shadow-2xl border border-white/10">
             </div>
         </div>
     </section>

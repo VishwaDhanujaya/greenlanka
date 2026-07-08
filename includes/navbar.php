@@ -10,7 +10,7 @@
                 
                 <!-- Logo (Left) -->
                 <div class="flex-shrink-0 flex items-center">
-                    <a href="index.php" class="flex items-center group">
+                    <a href="./" class="flex items-center group">
                         <img src="assets/images/common/logo.jpg" 
                              alt="Greenlanka" 
                              :class="scrolled ? 'h-10' : 'h-12 md:h-15'" 
@@ -20,14 +20,14 @@
 
                 <!-- Desktop Menu (Center) -->
                 <div class="hidden md:flex items-center justify-center space-x-6 lg:space-x-8">
-                    <a href="index.php" class="relative group py-2 text-gray-800 hover:text-brand-accent font-semibold text-xs tracking-widest uppercase transition-colors duration-300">
+                    <a href="./" class="relative group py-2 text-gray-800 hover:text-brand-accent font-semibold text-xs tracking-widest uppercase transition-colors duration-300">
                         <span>Home</span>
                         <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-brand-accent transition-all duration-300 group-hover:w-full"></span>
                     </a>
                     
                     <!-- About Us Dropdown -->
                     <div class="relative" @mouseenter="activeDropdown = 'about'" @mouseleave="activeDropdown = null">
-                        <a href="about.php" class="flex items-center gap-1.5 py-2 text-gray-800 hover:text-brand-accent font-semibold text-xs tracking-widest uppercase focus:outline-none transition-colors duration-300">
+                        <a href="about" class="flex items-center gap-1.5 py-2 text-gray-800 hover:text-brand-accent font-semibold text-xs tracking-widest uppercase focus:outline-none transition-colors duration-300">
                             <span>About Us</span>
                             <svg class="w-3 h-3 transition-transform duration-300" :class="activeDropdown === 'about' ? 'rotate-180 text-brand-accent' : 'text-gray-500'" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"></path>
@@ -44,9 +44,9 @@
                              class="absolute left-1/2 -translate-x-1/2 mt-1 w-52 rounded-xl shadow-xl bg-white/95 backdrop-blur-md ring-1 ring-brand-primary/5 border border-brand-primary/10 overflow-hidden divide-y divide-gray-100/50 focus:outline-none z-50" 
                              style="display: none;">
                             <div class="py-1.5">
-                                <a href="about.php#who-we-are" class="block px-5 py-2.5 text-xs font-medium text-gray-700 hover:bg-brand-light hover:text-brand-primary transition-colors duration-200">Who We Are</a>
-                                <a href="about.php#our-history" class="block px-5 py-2.5 text-xs font-medium text-gray-700 hover:bg-brand-light hover:text-brand-primary transition-colors duration-200">Our History</a>
-                                <a href="about.php#our-strengths" class="block px-5 py-2.5 text-xs font-medium text-gray-700 hover:bg-brand-light hover:text-brand-primary transition-colors duration-200">Our Leadership</a>
+                                <a href="about#who-we-are" class="block px-5 py-2.5 text-xs font-medium text-gray-700 hover:bg-brand-light hover:text-brand-primary transition-colors duration-200">Who We Are</a>
+                                <a href="about#our-history" class="block px-5 py-2.5 text-xs font-medium text-gray-700 hover:bg-brand-light hover:text-brand-primary transition-colors duration-200">Our History</a>
+                                <a href="about#our-strengths" class="block px-5 py-2.5 text-xs font-medium text-gray-700 hover:bg-brand-light hover:text-brand-primary transition-colors duration-200">Our Leadership</a>
                             </div>
                         </div>
                     </div>
@@ -70,27 +70,25 @@
                              class="absolute left-1/2 -translate-x-1/2 mt-1 w-60 rounded-xl shadow-xl bg-white/95 backdrop-blur-md ring-1 ring-brand-primary/5 border border-brand-primary/10 overflow-hidden divide-y divide-gray-100/50 focus:outline-none z-50" 
                              style="display: none;">
                             <div class="py-1.5">
-                                <a href="#" class="block px-5 py-2.5 text-xs font-medium text-gray-700 hover:bg-brand-light hover:text-brand-primary transition-colors duration-200">GARDEN DESIGNS</a>
-                                <a href="#" class="block px-5 py-2.5 text-xs font-medium text-gray-700 hover:bg-brand-light hover:text-brand-primary transition-colors duration-200">CONCEPT DEVELOPMENT</a>
-                                <a href="#" class="block px-5 py-2.5 text-xs font-medium text-gray-700 hover:bg-brand-light hover:text-brand-primary transition-colors duration-200">MAINTENANCE</a>
-                                <a href="#" class="block px-5 py-2.5 text-xs font-medium text-gray-700 hover:bg-brand-light hover:text-brand-primary transition-colors duration-200">IRRIGATION SYSTEMS</a>
+                                <a href="garden-designs" class="block px-5 py-2.5 text-xs font-medium text-gray-700 hover:bg-brand-light hover:text-brand-primary transition-colors duration-200">GARDEN DESIGNS</a>
+                                <a href="maintenance" class="block px-5 py-2.5 text-xs font-medium text-gray-700 hover:bg-brand-light hover:text-brand-primary transition-colors duration-200">MAINTENANCE</a>
                             </div>
                         </div>
                     </div>
 
-                    <a href="products.php" class="relative group py-2 text-gray-800 hover:text-brand-accent font-semibold text-xs tracking-widest uppercase transition-colors duration-300">
+                    <a href="products" class="relative group py-2 text-gray-800 hover:text-brand-accent font-semibold text-xs tracking-widest uppercase transition-colors duration-300">
                         <span>Products</span>
                         <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-brand-accent transition-all duration-300 group-hover:w-full"></span>
                     </a>
-                    <a href="projects.php" class="relative group py-2 text-gray-800 hover:text-brand-accent font-semibold text-xs tracking-widest uppercase transition-colors duration-300">
+                    <a href="projects" class="relative group py-2 text-gray-800 hover:text-brand-accent font-semibold text-xs tracking-widest uppercase transition-colors duration-300">
                         <span>Projects</span>
                         <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-brand-accent transition-all duration-300 group-hover:w-full"></span>
                     </a>
-                    <a href="export.php" class="relative group py-2 text-gray-800 hover:text-brand-accent font-semibold text-xs tracking-widest uppercase transition-colors duration-300">
+                    <a href="export" class="relative group py-2 text-gray-800 hover:text-brand-accent font-semibold text-xs tracking-widest uppercase transition-colors duration-300">
                         <span>Export</span>
                         <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-brand-accent transition-all duration-300 group-hover:w-full"></span>
                     </a>
-                    <a href="contact.php" class="relative group py-2 text-gray-800 hover:text-brand-accent font-semibold text-xs tracking-widest uppercase transition-colors duration-300">
+                    <a href="contact" class="relative group py-2 text-gray-800 hover:text-brand-accent font-semibold text-xs tracking-widest uppercase transition-colors duration-300">
                         <span>Contact Us</span>
                         <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-brand-accent transition-all duration-300 group-hover:w-full"></span>
                     </a>
@@ -148,7 +146,7 @@
              class="md:hidden bg-[#f5f2e9] border-t border-gray-200/50 shadow-inner overflow-hidden absolute left-0 right-0 z-40" 
              style="display: none;">
             <div class="px-4 pt-2 pb-5 space-y-1.5 text-center">
-                <a href="index.php" class="block px-4 py-2.5 rounded-lg text-sm font-semibold text-gray-800 hover:bg-brand-primary hover:text-white transition-all duration-200">Home</a>
+                <a href="./" class="block px-4 py-2.5 rounded-lg text-sm font-semibold text-gray-800 hover:bg-brand-primary hover:text-white transition-all duration-200">Home</a>
                 
                 <!-- About mobile dropdown -->
                 <div x-data="{ subOpen: false }">
@@ -161,9 +159,9 @@
                          x-transition:enter-start="opacity-0 -translate-y-1"
                          x-transition:enter-end="opacity-100 translate-y-0"
                          class="bg-black/5 py-1.5 rounded-lg my-1.5 space-y-1" style="display: none;">
-                        <a href="about.php#who-we-are" class="block px-4 py-2 text-xs font-semibold text-gray-600 hover:text-brand-primary transition-colors">Who We Are</a>
-                        <a href="about.php#our-history" class="block px-4 py-2 text-xs font-semibold text-gray-600 hover:text-brand-primary transition-colors">Our History</a>
-                        <a href="about.php#our-strengths" class="block px-4 py-2 text-xs font-semibold text-gray-600 hover:text-brand-primary transition-colors">Our Leadership</a>
+                        <a href="about#who-we-are" class="block px-4 py-2 text-xs font-semibold text-gray-600 hover:text-brand-primary transition-colors">Who We Are</a>
+                        <a href="about#our-history" class="block px-4 py-2 text-xs font-semibold text-gray-600 hover:text-brand-primary transition-colors">Our History</a>
+                        <a href="about#our-strengths" class="block px-4 py-2 text-xs font-semibold text-gray-600 hover:text-brand-primary transition-colors">Our Leadership</a>
                     </div>
                 </div>
 
@@ -178,17 +176,15 @@
                          x-transition:enter-start="opacity-0 -translate-y-1"
                          x-transition:enter-end="opacity-100 translate-y-0"
                          class="bg-black/5 py-1.5 rounded-lg my-1.5 space-y-1" style="display: none;">
-                        <a href="#" class="block px-4 py-2 text-xs font-semibold text-gray-600 hover:text-brand-primary transition-colors">GARDEN DESIGNS</a>
-                        <a href="#" class="block px-4 py-2 text-xs font-semibold text-gray-600 hover:text-brand-primary transition-colors">CONCEPT DEVELOPMENT</a>
-                        <a href="#" class="block px-4 py-2 text-xs font-semibold text-gray-600 hover:text-brand-primary transition-colors">MAINTENANCE</a>
-                        <a href="#" class="block px-4 py-2 text-xs font-semibold text-gray-600 hover:text-brand-primary transition-colors">IRRIGATION SYSTEMS</a>
+                        <a href="garden-designs" class="block px-4 py-2 text-xs font-semibold text-gray-600 hover:text-brand-primary transition-colors">GARDEN DESIGNS</a>
+                        <a href="maintenance" class="block px-4 py-2 text-xs font-semibold text-gray-600 hover:text-brand-primary transition-colors">MAINTENANCE</a>
                     </div>
                 </div>
 
-                <a href="products.php" class="block px-4 py-2.5 rounded-lg text-sm font-semibold text-gray-800 hover:bg-brand-primary hover:text-white transition-all duration-200">Products</a>
-                <a href="projects.php" class="block px-4 py-2.5 rounded-lg text-sm font-semibold text-gray-800 hover:bg-brand-primary hover:text-white transition-all duration-200">Projects</a>
-                <a href="export.php" class="block px-4 py-2.5 rounded-lg text-sm font-semibold text-gray-800 hover:bg-brand-primary hover:text-white transition-all duration-200">Export</a>
-                <a href="contact.php" class="block px-4 py-2.5 rounded-lg text-sm font-semibold text-gray-800 hover:bg-brand-primary hover:text-white transition-all duration-200">Contact Us</a>
+                <a href="products" class="block px-4 py-2.5 rounded-lg text-sm font-semibold text-gray-800 hover:bg-brand-primary hover:text-white transition-all duration-200">Products</a>
+                <a href="projects" class="block px-4 py-2.5 rounded-lg text-sm font-semibold text-gray-800 hover:bg-brand-primary hover:text-white transition-all duration-200">Projects</a>
+                <a href="export" class="block px-4 py-2.5 rounded-lg text-sm font-semibold text-gray-800 hover:bg-brand-primary hover:text-white transition-all duration-200">Export</a>
+                <a href="contact" class="block px-4 py-2.5 rounded-lg text-sm font-semibold text-gray-800 hover:bg-brand-primary hover:text-white transition-all duration-200">Contact Us</a>
             </div>
         </div>
 

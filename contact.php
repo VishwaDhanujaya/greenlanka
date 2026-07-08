@@ -273,19 +273,16 @@ include 'includes/subhero.php';
                             </div>
                         </div>
 
-                        <!-- Division Badges Grid -->
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-2">
+                        <!-- Division Logos Section -->
+                        <div class="flex flex-row items-center gap-4 sm:gap-6 pt-4 justify-start flex-nowrap">
+                            <!-- Green Lanka Plants Logo -->
+                            <img src="assets/images/common/greenlanka_plants.png" alt="Green Lanka Plants Logo" class="h-10 sm:h-14 w-auto object-contain rounded-lg transition-transform duration-300 hover:scale-105">
                             
-                            <!-- Badges 1: Green Lanka Plants -->
-                            <div class="bg-white border border-gray-100 p-6 rounded-2xl flex flex-col items-center justify-center text-center shadow-sm hover:shadow-lg transition-all duration-300 group">
-                                <img src="assets/images/common/greenlanka_plants.jpg" alt="Green Lanka Plants Logo" class="h-16 w-auto object-contain rounded p-1 border border-gray-100 bg-white shadow-inner group-hover:scale-105 transition-transform duration-300">
-                            </div>
-
-                            <!-- Badges 2: Greenlanka Agri & Horticulture -->
-                            <div class="bg-white border border-gray-100 p-6 rounded-2xl flex flex-col items-center justify-center text-center shadow-sm hover:shadow-lg transition-all duration-300 group">
-                                <img src="assets/images/common/greenlanka_agri.png" alt="Greenlanka Agri & Horticulture Logo" class="h-16 w-auto object-contain rounded p-1 border border-gray-100 bg-white shadow-inner group-hover:scale-105 transition-transform duration-300">
-                            </div>
-
+                            <!-- Vertical Divider -->
+                            <div class="h-10 sm:h-14 w-[1px] bg-brand-primary/20 flex-shrink-0"></div>
+                            
+                            <!-- Greenlanka Agri & Horticulture Logo -->
+                            <img src="assets/images/common/greenlanka_agri.png" alt="Greenlanka Agri & Horticulture Logo" class="h-14 sm:h-20 w-auto object-contain rounded-lg transition-transform duration-300 hover:scale-105">
                         </div>
                     </div>
 
@@ -307,7 +304,7 @@ include 'includes/subhero.php';
                                 GREENLANKA AGRI & HORTICULTURE (PVT) LTD is the premier partner for large-scale root balled tree suppliers and landscaping in Sri Lanka. Contact us today or learn more about our journey.
                             </p>
                             <div>
-                                <a href="about.php" class="inline-flex items-center gap-2 px-6 py-3 bg-brand-gold hover:bg-brand-primary hover:text-white text-brand-dark font-bold text-xs tracking-widest uppercase rounded-full shadow-md hover:shadow-lg transition-all duration-300 transform hover:-translate-y-0.5">
+                                <a href="about" class="inline-flex items-center gap-2 px-6 py-3 bg-brand-gold hover:bg-brand-primary hover:text-white text-brand-dark font-bold text-xs tracking-widest uppercase rounded-full shadow-md hover:shadow-lg transition-all duration-300 transform hover:-translate-y-0.5">
                                     <span>Learn More</span>
                                     <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg>
                                 </a>
