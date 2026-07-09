@@ -1,5 +1,6 @@
 <?php 
-$pageTitle = "Export";
+$pageTitle = "Plants Exporting & Global Logistics";
+$metaDesc = "Green Lanka specializes in packing and shipping high-quality live plants, sod, and root-balled trees worldwide by sea and air. Learn about our export compliance.";
 $subheroTitle = "Export";
 $subheroBreadcrumb = "Export";
 include 'includes/head.php'; 

@@ -1,5 +1,6 @@
 <?php 
-$pageTitle = "Our Projects";
+$pageTitle = "Our Recent Projects | Landmark Landscape Architecture";
+$metaDesc = "Explore our landscaping masterpieces across Sri Lanka, featuring resort landscapes, coastal gardens, and urban park developments like Sigiriya Water Garden.";
 $subheroTitle = "Our Projects";
 $subheroBreadcrumb = "Projects";
 include 'includes/head.php'; 

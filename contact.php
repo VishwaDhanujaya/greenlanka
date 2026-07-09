@@ -1,5 +1,6 @@
 <?php 
-$pageTitle = "Contact Us";
+$pageTitle = "Contact Us | Get Garden & Landscaping Solutions";
+$metaDesc = "Contact Green Lanka today. Visit our offices in Pasyala or Kelaniya, send us an email, or chat with us on WhatsApp for root-balled trees and garden solutions.";
 $subheroTitle = "Contact Us";
 $subheroBreadcrumb = "Contact Us";
 include 'includes/head.php'; 
@@ -122,7 +123,7 @@ include 'includes/subhero.php';
                     name: '', 
                     email: '', 
                     phone: '', 
-                    subject: '', 
+                    subject: '<?php echo isset($_GET['subject']) ? htmlspecialchars($_GET['subject'], ENT_QUOTES, 'UTF-8') : ''; ?>', 
                     message: '', 
                     isSubmitting: false, 
                     isSuccess: false,

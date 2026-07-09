@@ -1,5 +1,6 @@
 <?php 
-$pageTitle = "About Us";
+$pageTitle = "About Us | Leading Landscaping & Horticulture Services";
+$metaDesc = "Discover Green Lanka Agri & Horticulture, our history since 1996, our vision, mission, strengths, and leadership in landscaping services in Sri Lanka.";
 $subheroTitle = "About Us";
 $subheroBreadcrumb = "About Us";
 include 'includes/head.php'; 

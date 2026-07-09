@@ -1,5 +1,6 @@
 <?php 
-$pageTitle = "Products";
+$pageTitle = "Root Balled Trees, Nursery Plants & Garden Ware Portfolio";
+$metaDesc = "Browse our product range including mature specimen root-balled trees, ground covers, natural pebbles, stepping stones, and titanium cement garden-ware.";
 $subheroTitle = "Products";
 $subheroBreadcrumb = "Products";
 include 'includes/head.php'; 
@@ -40,7 +41,7 @@ include 'includes/subhero.php';
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-24">
             
             <!-- Category 1: Root Balled Trees -->
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <div id="root-balled-trees" class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center scroll-mt-24">
                 <!-- Image -->
                 <div class="lg:col-span-6 relative flex justify-center group">
                     <div class="absolute -inset-4 bg-brand-light rounded-2xl transform -rotate-1.5 z-0 border border-brand-primary/10 shadow-lg"></div>
@@ -73,7 +74,7 @@ include 'includes/subhero.php';
             </div>
 
             <!-- Category 2: Nursery's Plants (Alternating) -->
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <div id="nursery-plants" class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center scroll-mt-24">
                 <!-- Text / List (Left on Desktop) -->
                 <div class="lg:col-span-6 text-left space-y-6 lg:order-1 order-2">
                     <div class="space-y-2">
@@ -106,7 +107,7 @@ include 'includes/subhero.php';
             </div>
 
             <!-- Category 3: Ground Covers -->
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <div id="ground-covers" class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center scroll-mt-24">
                 <!-- Image -->
                 <div class="lg:col-span-6 relative flex justify-center group">
                     <div class="absolute -inset-4 bg-brand-light rounded-2xl transform -rotate-1.5 z-0 border border-brand-primary/10 shadow-lg"></div>
@@ -139,7 +140,7 @@ include 'includes/subhero.php';
             </div>
 
             <!-- Category 4: Pebbles & Stepping Stones (Alternating) -->
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <div id="pebbles-stepping-stones" class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center scroll-mt-24">
                 <!-- Text / List (Left on Desktop) -->
                 <div class="lg:col-span-6 text-left space-y-6 lg:order-1 order-2">
                     <div class="space-y-2">
@@ -172,7 +173,7 @@ include 'includes/subhero.php';
             </div>
 
             <!-- Category 5: Cement Garden-Ware -->
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <div id="cement-garden-ware" class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center scroll-mt-24">
                 <!-- Image -->
                 <div class="lg:col-span-6 relative flex justify-center group">
                     <div class="absolute -inset-4 bg-brand-light rounded-2xl transform -rotate-1.5 z-0 border border-brand-primary/10 shadow-lg"></div>

@@ -1,5 +1,6 @@
 <?php 
-$pageTitle = "Garden Designs";
+$pageTitle = "Luxury Garden Designs & Landscaping Concepts";
+$metaDesc = "Explore 12 curated luxury garden concepts, including formal, Japanese, water, rooftop, courtyard, and compound designs tailored by Green Lanka in Sri Lanka.";
 $subheroTitle = "Garden Designs";
 $subheroBreadcrumb = "Garden Designs";
 include 'includes/head.php'; 
@@ -45,7 +46,7 @@ include 'includes/subhero.php';
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 sm:gap-10">
                 
                 <!-- 1. Formal Garden -->
-                <div class="group bg-white/80 backdrop-blur-md rounded-[32px] overflow-hidden border border-gray-100/80 shadow-[0_10px_35px_rgba(0,0,0,0.02)] hover:shadow-[0_25px_60px_rgba(44,94,59,0.12)] hover:border-brand-gold/40 hover:-translate-y-1.5 transition-all duration-500 flex flex-col h-full relative cursor-pointer before:absolute before:inset-0 before:-translate-x-full hover:before:translate-x-full before:bg-gradient-to-r before:from-transparent before:via-white/20 before:to-transparent before:transition-transform before:duration-1000 before:z-10">
+                <a href="contact?subject=Inquiry about Formal Garden" class="group bg-white/80 backdrop-blur-md rounded-[32px] overflow-hidden border border-gray-100/80 shadow-[0_10px_35px_rgba(0,0,0,0.02)] hover:shadow-[0_25px_60px_rgba(44,94,59,0.12)] hover:border-brand-gold/40 hover:-translate-y-1.5 transition-all duration-500 flex flex-col h-full relative before:absolute before:inset-0 before:-translate-x-full hover:before:translate-x-full before:bg-gradient-to-r before:from-transparent before:via-white/20 before:to-transparent before:transition-transform before:duration-1000 before:z-10">
                     <!-- Floating Elegant Number -->
                     <div class="absolute top-6 left-6 z-20 bg-brand-dark/50 backdrop-blur-md text-brand-gold font-display font-semibold text-xs tracking-widest px-4 py-1.5 rounded-full border border-brand-gold/20 shadow-md">
                         01
@@ -65,10 +66,10 @@ include 'includes/subhero.php';
                             </p>
                         </div>
                     </div>
-                </div>
+                </a>
 
                 <!-- 2. Forest Garden -->
-                <div class="group bg-white/80 backdrop-blur-md rounded-[32px] overflow-hidden border border-gray-100/80 shadow-[0_10px_35px_rgba(0,0,0,0.02)] hover:shadow-[0_25px_60px_rgba(44,94,59,0.12)] hover:border-brand-gold/40 hover:-translate-y-1.5 transition-all duration-500 flex flex-col h-full relative cursor-pointer before:absolute before:inset-0 before:-translate-x-full hover:before:translate-x-full before:bg-gradient-to-r before:from-transparent before:via-white/20 before:to-transparent before:transition-transform before:duration-1000 before:z-10">
+                <a href="contact?subject=Inquiry about Forest Garden" class="group bg-white/80 backdrop-blur-md rounded-[32px] overflow-hidden border border-gray-100/80 shadow-[0_10px_35px_rgba(0,0,0,0.02)] hover:shadow-[0_25px_60px_rgba(44,94,59,0.12)] hover:border-brand-gold/40 hover:-translate-y-1.5 transition-all duration-500 flex flex-col h-full relative before:absolute before:inset-0 before:-translate-x-full hover:before:translate-x-full before:bg-gradient-to-r before:from-transparent before:via-white/20 before:to-transparent before:transition-transform before:duration-1000 before:z-10">
                     <!-- Floating Number -->
                     <div class="absolute top-6 left-6 z-20 bg-brand-dark/50 backdrop-blur-md text-brand-gold font-display font-semibold text-xs tracking-widest px-4 py-1.5 rounded-full border border-brand-gold/20 shadow-md">
                         02
@@ -86,10 +87,10 @@ include 'includes/subhero.php';
                             </p>
                         </div>
                     </div>
-                </div>
+                </a>
 
                 <!-- 3. Japanese Garden -->
-                <div class="group bg-white/80 backdrop-blur-md rounded-[32px] overflow-hidden border border-gray-100/80 shadow-[0_10px_35px_rgba(0,0,0,0.02)] hover:shadow-[0_25px_60px_rgba(44,94,59,0.12)] hover:border-brand-gold/40 hover:-translate-y-1.5 transition-all duration-500 flex flex-col h-full relative cursor-pointer before:absolute before:inset-0 before:-translate-x-full hover:before:translate-x-full before:bg-gradient-to-r before:from-transparent before:via-white/20 before:to-transparent before:transition-transform before:duration-1000 before:z-10">
+                <a href="contact?subject=Inquiry about Japanese Garden" class="group bg-white/80 backdrop-blur-md rounded-[32px] overflow-hidden border border-gray-100/80 shadow-[0_10px_35px_rgba(0,0,0,0.02)] hover:shadow-[0_25px_60px_rgba(44,94,59,0.12)] hover:border-brand-gold/40 hover:-translate-y-1.5 transition-all duration-500 flex flex-col h-full relative before:absolute before:inset-0 before:-translate-x-full hover:before:translate-x-full before:bg-gradient-to-r before:from-transparent before:via-white/20 before:to-transparent before:transition-transform before:duration-1000 before:z-10">
                     <!-- Floating Number -->
                     <div class="absolute top-6 left-6 z-20 bg-brand-dark/50 backdrop-blur-md text-brand-gold font-display font-semibold text-xs tracking-widest px-4 py-1.5 rounded-full border border-brand-gold/20 shadow-md">
                         03
@@ -107,10 +108,10 @@ include 'includes/subhero.php';
                             </p>
                         </div>
                     </div>
-                </div>
+                </a>
 
                 <!-- 4. Water Garden -->
-                <div class="group bg-white/80 backdrop-blur-md rounded-[32px] overflow-hidden border border-gray-100/80 shadow-[0_10px_35px_rgba(0,0,0,0.02)] hover:shadow-[0_25px_60px_rgba(44,94,59,0.12)] hover:border-brand-gold/40 hover:-translate-y-1.5 transition-all duration-500 flex flex-col h-full relative cursor-pointer before:absolute before:inset-0 before:-translate-x-full hover:before:translate-x-full before:bg-gradient-to-r before:from-transparent before:via-white/20 before:to-transparent before:transition-transform before:duration-1000 before:z-10">
+                <a href="contact?subject=Inquiry about Water Garden" class="group bg-white/80 backdrop-blur-md rounded-[32px] overflow-hidden border border-gray-100/80 shadow-[0_10px_35px_rgba(0,0,0,0.02)] hover:shadow-[0_25px_60px_rgba(44,94,59,0.12)] hover:border-brand-gold/40 hover:-translate-y-1.5 transition-all duration-500 flex flex-col h-full relative before:absolute before:inset-0 before:-translate-x-full hover:before:translate-x-full before:bg-gradient-to-r before:from-transparent before:via-white/20 before:to-transparent before:transition-transform before:duration-1000 before:z-10">
                     <!-- Floating Number -->
                     <div class="absolute top-6 left-6 z-20 bg-brand-dark/50 backdrop-blur-md text-brand-gold font-display font-semibold text-xs tracking-widest px-4 py-1.5 rounded-full border border-brand-gold/20 shadow-md">
                         04
@@ -128,10 +129,10 @@ include 'includes/subhero.php';
                             </p>
                         </div>
                     </div>
-                </div>
+                </a>
 
                 <!-- 5. Mini Garden -->
-                <div class="group bg-white/80 backdrop-blur-md rounded-[32px] overflow-hidden border border-gray-100/80 shadow-[0_10px_35px_rgba(0,0,0,0.02)] hover:shadow-[0_25px_60px_rgba(44,94,59,0.12)] hover:border-brand-gold/40 hover:-translate-y-1.5 transition-all duration-500 flex flex-col h-full relative cursor-pointer before:absolute before:inset-0 before:-translate-x-full hover:before:translate-x-full before:bg-gradient-to-r before:from-transparent before:via-white/20 before:to-transparent before:transition-transform before:duration-1000 before:z-10">
+                <a href="contact?subject=Inquiry about Mini Garden" class="group bg-white/80 backdrop-blur-md rounded-[32px] overflow-hidden border border-gray-100/80 shadow-[0_10px_35px_rgba(0,0,0,0.02)] hover:shadow-[0_25px_60px_rgba(44,94,59,0.12)] hover:border-brand-gold/40 hover:-translate-y-1.5 transition-all duration-500 flex flex-col h-full relative before:absolute before:inset-0 before:-translate-x-full hover:before:translate-x-full before:bg-gradient-to-r before:from-transparent before:via-white/20 before:to-transparent before:transition-transform before:duration-1000 before:z-10">
                     <!-- Floating Number -->
                     <div class="absolute top-6 left-6 z-20 bg-brand-dark/50 backdrop-blur-md text-brand-gold font-display font-semibold text-xs tracking-widest px-4 py-1.5 rounded-full border border-brand-gold/20 shadow-md">
                         05
@@ -149,10 +150,10 @@ include 'includes/subhero.php';
                             </p>
                         </div>
                     </div>
-                </div>
+                </a>
 
                 <!-- 6. Green Rooftop -->
-                <div class="group bg-white/80 backdrop-blur-md rounded-[32px] overflow-hidden border border-gray-100/80 shadow-[0_10px_35px_rgba(0,0,0,0.02)] hover:shadow-[0_25px_60px_rgba(44,94,59,0.12)] hover:border-brand-gold/40 hover:-translate-y-1.5 transition-all duration-500 flex flex-col h-full relative cursor-pointer before:absolute before:inset-0 before:-translate-x-full hover:before:translate-x-full before:bg-gradient-to-r before:from-transparent before:via-white/20 before:to-transparent before:transition-transform before:duration-1000 before:z-10">
+                <a href="contact?subject=Inquiry about Green Rooftop" class="group bg-white/80 backdrop-blur-md rounded-[32px] overflow-hidden border border-gray-100/80 shadow-[0_10px_35px_rgba(0,0,0,0.02)] hover:shadow-[0_25px_60px_rgba(44,94,59,0.12)] hover:border-brand-gold/40 hover:-translate-y-1.5 transition-all duration-500 flex flex-col h-full relative before:absolute before:inset-0 before:-translate-x-full hover:before:translate-x-full before:bg-gradient-to-r before:from-transparent before:via-white/20 before:to-transparent before:transition-transform before:duration-1000 before:z-10">
                     <!-- Floating Number -->
                     <div class="absolute top-6 left-6 z-20 bg-brand-dark/50 backdrop-blur-md text-brand-gold font-display font-semibold text-xs tracking-widest px-4 py-1.5 rounded-full border border-brand-gold/20 shadow-md">
                         06
@@ -170,10 +171,10 @@ include 'includes/subhero.php';
                             </p>
                         </div>
                     </div>
-                </div>
+                </a>
 
                 <!-- 7. Courtyard -->
-                <div class="group bg-white/80 backdrop-blur-md rounded-[32px] overflow-hidden border border-gray-100/80 shadow-[0_10px_35px_rgba(0,0,0,0.02)] hover:shadow-[0_25px_60px_rgba(44,94,59,0.12)] hover:border-brand-gold/40 hover:-translate-y-1.5 transition-all duration-500 flex flex-col h-full relative cursor-pointer before:absolute before:inset-0 before:-translate-x-full hover:before:translate-x-full before:bg-gradient-to-r before:from-transparent before:via-white/20 before:to-transparent before:transition-transform before:duration-1000 before:z-10">
+                <a href="contact?subject=Inquiry about Courtyard Garden" class="group bg-white/80 backdrop-blur-md rounded-[32px] overflow-hidden border border-gray-100/80 shadow-[0_10px_35px_rgba(0,0,0,0.02)] hover:shadow-[0_25px_60px_rgba(44,94,59,0.12)] hover:border-brand-gold/40 hover:-translate-y-1.5 transition-all duration-500 flex flex-col h-full relative before:absolute before:inset-0 before:-translate-x-full hover:before:translate-x-full before:bg-gradient-to-r before:from-transparent before:via-white/20 before:to-transparent before:transition-transform before:duration-1000 before:z-10">
                     <!-- Floating Number -->
                     <div class="absolute top-6 left-6 z-20 bg-brand-dark/50 backdrop-blur-md text-brand-gold font-display font-semibold text-xs tracking-widest px-4 py-1.5 rounded-full border border-brand-gold/20 shadow-md">
                         07
@@ -191,10 +192,10 @@ include 'includes/subhero.php';
                             </p>
                         </div>
                     </div>
-                </div>
+                </a>
 
                 <!-- 8. Private Compound -->
-                <div class="group bg-white/80 backdrop-blur-md rounded-[32px] overflow-hidden border border-gray-100/80 shadow-[0_10px_35px_rgba(0,0,0,0.02)] hover:shadow-[0_25px_60px_rgba(44,94,59,0.12)] hover:border-brand-gold/40 hover:-translate-y-1.5 transition-all duration-500 flex flex-col h-full relative cursor-pointer before:absolute before:inset-0 before:-translate-x-full hover:before:translate-x-full before:bg-gradient-to-r before:from-transparent before:via-white/20 before:to-transparent before:transition-transform before:duration-1000 before:z-10">
+                <a href="contact?subject=Inquiry about Private Compound Landscaping" class="group bg-white/80 backdrop-blur-md rounded-[32px] overflow-hidden border border-gray-100/80 shadow-[0_10px_35px_rgba(0,0,0,0.02)] hover:shadow-[0_25px_60px_rgba(44,94,59,0.12)] hover:border-brand-gold/40 hover:-translate-y-1.5 transition-all duration-500 flex flex-col h-full relative before:absolute before:inset-0 before:-translate-x-full hover:before:translate-x-full before:bg-gradient-to-r before:from-transparent before:via-white/20 before:to-transparent before:transition-transform before:duration-1000 before:z-10">
                     <!-- Floating Number -->
                     <div class="absolute top-6 left-6 z-20 bg-brand-dark/50 backdrop-blur-md text-brand-gold font-display font-semibold text-xs tracking-widest px-4 py-1.5 rounded-full border border-brand-gold/20 shadow-md">
                         08
@@ -212,10 +213,10 @@ include 'includes/subhero.php';
                             </p>
                         </div>
                     </div>
-                </div>
+                </a>
 
                 <!-- 9. Public Compound -->
-                <div class="group bg-white/80 backdrop-blur-md rounded-[32px] overflow-hidden border border-gray-100/80 shadow-[0_10px_35px_rgba(0,0,0,0.02)] hover:shadow-[0_25px_60px_rgba(44,94,59,0.12)] hover:border-brand-gold/40 hover:-translate-y-1.5 transition-all duration-500 flex flex-col h-full relative cursor-pointer before:absolute before:inset-0 before:-translate-x-full hover:before:translate-x-full before:bg-gradient-to-r before:from-transparent before:via-white/20 before:to-transparent before:transition-transform before:duration-1000 before:z-10">
+                <a href="contact?subject=Inquiry about Public Compound Landscaping" class="group bg-white/80 backdrop-blur-md rounded-[32px] overflow-hidden border border-gray-100/80 shadow-[0_10px_35px_rgba(0,0,0,0.02)] hover:shadow-[0_25px_60px_rgba(44,94,59,0.12)] hover:border-brand-gold/40 hover:-translate-y-1.5 transition-all duration-500 flex flex-col h-full relative before:absolute before:inset-0 before:-translate-x-full hover:before:translate-x-full before:bg-gradient-to-r before:from-transparent before:via-white/20 before:to-transparent before:transition-transform before:duration-1000 before:z-10">
                     <!-- Floating Number -->
                     <div class="absolute top-6 left-6 z-20 bg-brand-dark/50 backdrop-blur-md text-brand-gold font-display font-semibold text-xs tracking-widest px-4 py-1.5 rounded-full border border-brand-gold/20 shadow-md">
                         09
@@ -233,10 +234,10 @@ include 'includes/subhero.php';
                             </p>
                         </div>
                     </div>
-                </div>
+                </a>
 
                 <!-- 10. Green City -->
-                <div class="group bg-white/80 backdrop-blur-md rounded-[32px] overflow-hidden border border-gray-100/80 shadow-[0_10px_35px_rgba(0,0,0,0.02)] hover:shadow-[0_25px_60px_rgba(44,94,59,0.12)] hover:border-brand-gold/40 hover:-translate-y-1.5 transition-all duration-500 flex flex-col h-full relative cursor-pointer before:absolute before:inset-0 before:-translate-x-full hover:before:translate-x-full before:bg-gradient-to-r before:from-transparent before:via-white/20 before:to-transparent before:transition-transform before:duration-1000 before:z-10">
+                <a href="contact?subject=Inquiry about Green City Projects" class="group bg-white/80 backdrop-blur-md rounded-[32px] overflow-hidden border border-gray-100/80 shadow-[0_10px_35px_rgba(0,0,0,0.02)] hover:shadow-[0_25px_60px_rgba(44,94,59,0.12)] hover:border-brand-gold/40 hover:-translate-y-1.5 transition-all duration-500 flex flex-col h-full relative before:absolute before:inset-0 before:-translate-x-full hover:before:translate-x-full before:bg-gradient-to-r before:from-transparent before:via-white/20 before:to-transparent before:transition-transform before:duration-1000 before:z-10">
                     <!-- Floating Number -->
                     <div class="absolute top-6 left-6 z-20 bg-brand-dark/50 backdrop-blur-md text-brand-gold font-display font-semibold text-xs tracking-widest px-4 py-1.5 rounded-full border border-brand-gold/20 shadow-md">
                         10
@@ -254,10 +255,10 @@ include 'includes/subhero.php';
                             </p>
                         </div>
                     </div>
-                </div>
+                </a>
 
                 <!-- 11. DIY Garden -->
-                <div class="group bg-white/80 backdrop-blur-md rounded-[32px] overflow-hidden border border-gray-100/80 shadow-[0_10px_35px_rgba(0,0,0,0.02)] hover:shadow-[0_25px_60px_rgba(44,94,59,0.12)] hover:border-brand-gold/40 hover:-translate-y-1.5 transition-all duration-500 flex flex-col h-full relative cursor-pointer before:absolute before:inset-0 before:-translate-x-full hover:before:translate-x-full before:bg-gradient-to-r before:from-transparent before:via-white/20 before:to-transparent before:transition-transform before:duration-1000 before:z-10">
+                <a href="contact?subject=Inquiry about DIY Garden Projects" class="group bg-white/80 backdrop-blur-md rounded-[32px] overflow-hidden border border-gray-100/80 shadow-[0_10px_35px_rgba(0,0,0,0.02)] hover:shadow-[0_25px_60px_rgba(44,94,59,0.12)] hover:border-brand-gold/40 hover:-translate-y-1.5 transition-all duration-500 flex flex-col h-full relative before:absolute before:inset-0 before:-translate-x-full hover:before:translate-x-full before:bg-gradient-to-r before:from-transparent before:via-white/20 before:to-transparent before:transition-transform before:duration-1000 before:z-10">
                     <!-- Floating Number -->
                     <div class="absolute top-6 left-6 z-20 bg-brand-dark/50 backdrop-blur-md text-brand-gold font-display font-semibold text-xs tracking-widest px-4 py-1.5 rounded-full border border-brand-gold/20 shadow-md">
                         11
@@ -275,10 +276,10 @@ include 'includes/subhero.php';
                             </p>
                         </div>
                     </div>
-                </div>
+                </a>
 
                 <!-- 12. Greenery Building -->
-                <div class="group bg-white/80 backdrop-blur-md rounded-[32px] overflow-hidden border border-gray-100/80 shadow-[0_10px_35px_rgba(0,0,0,0.02)] hover:shadow-[0_25px_60px_rgba(44,94,59,0.12)] hover:border-brand-gold/40 hover:-translate-y-1.5 transition-all duration-500 flex flex-col h-full relative cursor-pointer before:absolute before:inset-0 before:-translate-x-full hover:before:translate-x-full before:bg-gradient-to-r before:from-transparent before:via-white/20 before:to-transparent before:transition-transform before:duration-1000 before:z-10">
+                <a href="contact?subject=Inquiry about Greenery Building Projects" class="group bg-white/80 backdrop-blur-md rounded-[32px] overflow-hidden border border-gray-100/80 shadow-[0_10px_35px_rgba(0,0,0,0.02)] hover:shadow-[0_25px_60px_rgba(44,94,59,0.12)] hover:border-brand-gold/40 hover:-translate-y-1.5 transition-all duration-500 flex flex-col h-full relative before:absolute before:inset-0 before:-translate-x-full hover:before:translate-x-full before:bg-gradient-to-r before:from-transparent before:via-white/20 before:to-transparent before:transition-transform before:duration-1000 before:z-10">
                     <!-- Floating Number -->
                     <div class="absolute top-6 left-6 z-20 bg-brand-dark/50 backdrop-blur-md text-brand-gold font-display font-semibold text-xs tracking-widest px-4 py-1.5 rounded-full border border-brand-gold/20 shadow-md">
                         12
@@ -296,7 +297,7 @@ include 'includes/subhero.php';
                             </p>
                         </div>
                     </div>
-                </div>
+                </a>
 
             </div>
         </div>

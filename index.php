@@ -1,5 +1,6 @@
 <?php 
-$pageTitle = "Home";
+$pageTitle = "Largest Root Balled Tree Supplier in Sri Lanka";
+$metaDesc = "Green Lanka is Sri Lanka's leading and largest supplier of root-balled trees, nursery plants, turf grass, and garden accessories. Serving local & foreign clients since 1999.";
 include 'includes/head.php'; 
 include 'includes/topbar.php'; 
 include 'includes/navbar.php'; 
@@ -17,7 +18,7 @@ include 'includes/navbar.php';
                 title: 'GREENLANKA',
                 subtitle: 'One stop for total garden solutions',
                 cta: 'Explore Products',
-                link: '#products'
+                link: 'products'
             },
             {
                 image: 'assets/images/home/hero_nature_2.png',
@@ -25,7 +26,7 @@ include 'includes/navbar.php';
                 title: '82 ACRES OF NURSERY LAND',
                 subtitle: 'With a workforce of 160 personnel, our owned Nurseries are across 82 acres of land',
                 cta: 'View Our Projects',
-                link: '#projects'
+                link: 'projects'
             },
             {
                 image: 'assets/images/home/hero_nature_3.png',
@@ -33,7 +34,7 @@ include 'includes/navbar.php';
                 title: 'OVER 25 YEARS OF SERVICE EXCELLENCE',
                 subtitle: 'We have served local & foreign Happy customers over the past 25 years',
                 cta: 'Contact Us Now',
-                link: '#about'
+                link: 'contact'
             }
         ],
         activeSlide: 0,
@@ -62,9 +63,9 @@ include 'includes/navbar.php';
                     <span x-show="slide.tagline" x-text="slide.tagline"
                           class="text-brand-gold font-bold tracking-[0.3em] text-xs sm:text-sm uppercase mb-4 animate-fade-in block">
                     </span>
-                    <h1 class="text-white text-4xl sm:text-6xl md:text-7xl font-bold tracking-wide leading-[1.1] max-w-4xl uppercase font-display drop-shadow-md">
+                    <h2 class="text-white text-4xl sm:text-6xl md:text-7xl font-bold tracking-wide leading-[1.1] max-w-4xl uppercase font-display drop-shadow-md">
                         <span x-text="slide.title"></span>
-                    </h1>
+                    </h2>
                     <div class="h-[2px] bg-brand-gold/60 w-24 mx-auto my-6 animate-pulse"></div>
                     <p class="text-gray-200 text-base sm:text-xl md:text-2xl font-light tracking-wide max-w-3xl leading-relaxed font-sans mb-10 drop-shadow-sm">
                         <span x-text="slide.subtitle"></span>
@@ -118,10 +119,10 @@ include 'includes/navbar.php';
                 <div class="lg:col-span-6 space-y-8">
                     <div class="space-y-3">
                         <span class="text-xs font-bold tracking-[0.25em] text-brand-accent uppercase block">WELCOME TO GREENLANKA</span>
-                        <h2 class="text-3.5xl sm:text-4.5xl lg:text-5xl font-bold text-brand-dark leading-[1.15] font-display">
+                        <h1 class="text-3.5xl sm:text-4.5xl lg:text-5xl font-bold text-brand-dark leading-[1.15] font-display">
                             Greenlanka is the <br>
                             <span class="font-accent text-brand-accent italic font-normal">Largest Root Balled</span> Tree Supplier in Sri Lanka
-                        </h2>
+                        </h1>
                         <img src="assets/images/common/separator.png" alt="separator" class="h-auto w-24 mt-4 object-contain">
                     </div>
                     
@@ -187,7 +188,7 @@ include 'includes/navbar.php';
             <div class="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-12 max-w-5xl mx-auto">
                 
                 <!-- Category 1: Plants -->
-                <div class="group flex flex-col items-center cursor-pointer">
+                <a href="products#nursery-plants" class="group flex flex-col items-center">
                     <div class="p-2 rounded-full border border-gray-200/80 group-hover:border-brand-gold/60 transition-all duration-500 transform group-hover:scale-105">
                         <div class="relative w-36 h-36 sm:w-44 sm:h-44 rounded-full overflow-hidden border border-white shadow-md group-hover:shadow-2xl transition-all duration-500">
                             <img src="assets/images/products/nursery_plants.jpg" alt="Plants" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-out">
@@ -195,10 +196,10 @@ include 'includes/navbar.php';
                         </div>
                     </div>
                     <h3 class="mt-6 font-bold text-xs sm:text-sm tracking-widest uppercase text-brand-dark group-hover:text-brand-accent transition-colors duration-300 font-display">Plants</h3>
-                </div>
+                </a>
 
                 <!-- Category 2: Furniture -->
-                <div class="group flex flex-col items-center cursor-pointer">
+                <a href="products#cement-garden-ware" class="group flex flex-col items-center">
                     <div class="p-2 rounded-full border border-gray-200/80 group-hover:border-brand-gold/60 transition-all duration-500 transform group-hover:scale-105">
                         <div class="relative w-36 h-36 sm:w-44 sm:h-44 rounded-full overflow-hidden border border-white shadow-md group-hover:shadow-2xl transition-all duration-500">
                             <img src="https://images.unsplash.com/photo-1581428982868-e410dd047a90?w=500&auto=format&fit=crop&q=80" alt="Furniture" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-out">
@@ -206,10 +207,10 @@ include 'includes/navbar.php';
                         </div>
                     </div>
                     <h3 class="mt-6 font-bold text-xs sm:text-sm tracking-widest uppercase text-brand-dark group-hover:text-brand-accent transition-colors duration-300 font-display">Furniture</h3>
-                </div>
+                </a>
 
                 <!-- Category 3: Pots -->
-                <div class="group flex flex-col items-center cursor-pointer">
+                <a href="products#cement-garden-ware" class="group flex flex-col items-center">
                     <div class="p-2 rounded-full border border-gray-200/80 group-hover:border-brand-gold/60 transition-all duration-500 transform group-hover:scale-105">
                         <div class="relative w-36 h-36 sm:w-44 sm:h-44 rounded-full overflow-hidden border border-white shadow-md group-hover:shadow-2xl transition-all duration-500">
                             <img src="assets/images/products/cement_garden.jpg" alt="Pots" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-out">
@@ -217,10 +218,10 @@ include 'includes/navbar.php';
                         </div>
                     </div>
                     <h3 class="mt-6 font-bold text-xs sm:text-sm tracking-widest uppercase text-brand-dark group-hover:text-brand-accent transition-colors duration-300 font-display">Pots</h3>
-                </div>
+                </a>
 
                 <!-- Category 4: Pebbles & Paving -->
-                <div class="group flex flex-col items-center cursor-pointer">
+                <a href="products#pebbles-stepping-stones" class="group flex flex-col items-center">
                     <div class="p-2 rounded-full border border-gray-200/80 group-hover:border-brand-gold/60 transition-all duration-500 transform group-hover:scale-105">
                         <div class="relative w-36 h-36 sm:w-44 sm:h-44 rounded-full overflow-hidden border border-white shadow-md group-hover:shadow-2xl transition-all duration-500">
                             <img src="assets/images/products/pebbles_stepping.jpg" alt="Pebbles & Paving" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-out">
@@ -228,7 +229,7 @@ include 'includes/navbar.php';
                         </div>
                     </div>
                     <h3 class="mt-6 font-bold text-xs sm:text-sm tracking-widest uppercase text-brand-dark group-hover:text-brand-accent transition-colors duration-300 font-display">Pebbles & Paving</h3>
-                </div>
+                </a>
 
             </div>
         </div>
@@ -270,8 +271,7 @@ include 'includes/navbar.php';
     <!-- Section: Top Products -->
     <section class="py-24 bg-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            
-            <div class="mb-16">
+                     <div class="mb-16">
                 <h2 class="text-3xl sm:text-4.5xl font-bold text-brand-dark mt-2 font-display uppercase tracking-wider">Top Products</h2>
                 <img src="assets/images/common/separator.png" alt="separator" class="h-auto w-20 mx-auto mt-4 object-contain">
             </div>
@@ -279,7 +279,7 @@ include 'includes/navbar.php';
             <!-- Products Grid -->
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
                              <!-- Product Card 1: Fruit Trees -->
-                <div class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-2xl hover:-translate-y-1.5 border border-gray-100 transition-all duration-500">
+                <a href="products#nursery-plants" class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-2xl hover:-translate-y-1.5 border border-gray-100 transition-all duration-500 block">
                     <div class="relative h-64 overflow-hidden bg-gray-100">
                         <img src="assets/images/home/fruit_trees.jpg" alt="Fruit Trees" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-out">
                     </div>
@@ -288,10 +288,10 @@ include 'includes/navbar.php';
                         <h3 class="font-bold text-base sm:text-lg text-brand-dark font-display group-hover:text-brand-primary transition-colors duration-300">Fruit Trees</h3>
                         <p class="text-xs sm:text-sm text-gray-500 font-light leading-relaxed">Specially grown disease-resistant sweet fruit varieties ideal for home gardens.</p>
                     </div>
-                </div>
+                </a>
 
                 <!-- Product Card 2: Bamboo -->
-                <div class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-2xl hover:-translate-y-1.5 border border-gray-100 transition-all duration-500">
+                <a href="products#nursery-plants" class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-2xl hover:-translate-y-1.5 border border-gray-100 transition-all duration-500 block">
                     <div class="relative h-64 overflow-hidden bg-gray-100">
                         <img src="assets/images/home/bamboo.jpg" alt="Bamboo" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-out">
                     </div>
@@ -300,10 +300,10 @@ include 'includes/navbar.php';
                         <h3 class="font-bold text-base sm:text-lg text-brand-dark font-display group-hover:text-brand-primary transition-colors duration-300">Bamboo</h3>
                         <p class="text-xs sm:text-sm text-gray-500 font-light leading-relaxed">Lush green privacy hedges and bamboo screens for premium landscaping borders.</p>
                     </div>
-                </div>
+                </a>
 
                 <!-- Product Card 3: Nursery Plants -->
-                <div class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-2xl hover:-translate-y-1.5 border border-gray-100 transition-all duration-500">
+                <a href="products#nursery-plants" class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-2xl hover:-translate-y-1.5 border border-gray-100 transition-all duration-500 block">
                     <div class="relative h-64 overflow-hidden bg-gray-100">
                         <img src="assets/images/home/nursery_plants.jpg" alt="Nursery Plants" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-out">
                     </div>
@@ -312,26 +312,75 @@ include 'includes/navbar.php';
                         <h3 class="font-bold text-base sm:text-lg text-brand-dark font-display group-hover:text-brand-primary transition-colors duration-300">Nursery Plants</h3>
                         <p class="text-xs sm:text-sm text-gray-500 font-light leading-relaxed">Widest collection of acclimatized ground covers, flowers, and ornamental shrubs.</p>
                     </div>
-                </div>
+                </a>
 
                 <!-- Product Card 4: Root Balled Trees -->
-                <div class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-2xl hover:-translate-y-1.5 border border-gray-100 transition-all duration-500">
+                <a href="products#root-balled-trees" class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-2xl hover:-translate-y-1.5 border border-gray-100 transition-all duration-500 block">
                     <div class="relative h-64 overflow-hidden bg-gray-100">
-                        <img src="assets/images/home/root%20balled%20trees.jpg" alt="Root Badded Trees" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-out">
+                        <img src="assets/images/home/root%20balled%20trees.jpg" alt="Root Balled Trees" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-out">
                     </div>
                     <div class="p-6 text-left space-y-2">
                         <span class="text-brand-accent text-[10px] font-bold uppercase tracking-widest block">Specimen Trees</span>
                         <h3 class="font-bold text-base sm:text-lg text-brand-dark font-display group-hover:text-brand-primary transition-colors duration-300">Root Balled Trees</h3>
                         <p class="text-xs sm:text-sm text-gray-500 font-light leading-relaxed">Mature trees ready for instant transplantation with guaranteed survival rates.</p>
                     </div>
-                </div>
-
+                </a>
             </div>
         </div>
     </section>
 
     <!-- Section: Recent Projects -->
-    <section id="projects" x-data="{ open: false, activeImage: '' }" class="py-24 bg-[#f9fbf9] border-t border-gray-100 overflow-hidden relative">
+    <section id="projects" x-data="{ 
+        open: false, 
+        activeImage: '',
+        currentIndex: 0,
+        projects: [
+            {
+                title: 'Water Garden',
+                subtitle: 'Water Garden - Sigiriya',
+                tag: 'Resort Landscape',
+                image: 'assets/images/projects/watergarden_sigiriya.jpg'
+            },
+            {
+                title: 'Anilana Nilaveli',
+                subtitle: 'Anilana - Nilaveli',
+                tag: 'Coastal Gardening',
+                image: 'assets/images/projects/nilaweli.jpg'
+            },
+            {
+                title: 'Port City',
+                subtitle: 'Port City - Colombo',
+                tag: 'Urban Park Development',
+                image: 'assets/images/projects/port_city.jpg'
+            },
+            {
+                title: 'Sun Aqua',
+                subtitle: 'Sun Aqua - Pasikudah',
+                tag: 'Resort Gardens',
+                image: 'assets/images/projects/sunaqua.jpg'
+            },
+            {
+                title: 'Movenpick',
+                subtitle: 'Movenpick - Colombo',
+                tag: 'Urban Vertical Garden',
+                image: 'assets/images/projects/movenpick.jpg'
+            },
+            {
+                title: 'MAS Thurulie',
+                subtitle: 'MAS THURULIE - THULHIRIYA',
+                tag: 'Eco Manufacturing Site',
+                image: 'assets/images/projects/mas_thuruliye.jpg'
+            }
+        ],
+        next() {
+            const visible = window.innerWidth >= 768 ? 3 : 1;
+            this.currentIndex = (this.currentIndex + 1) > (this.projects.length - visible) ? 0 : this.currentIndex + 1;
+        },
+        prev() {
+            const visible = window.innerWidth >= 768 ? 3 : 1;
+            this.currentIndex = (this.currentIndex - 1) < 0 ? (this.projects.length - visible) : this.currentIndex - 1;
+        }
+    }" class="py-24 bg-[#f9fbf9] border-t border-gray-100 overflow-hidden relative">
         <!-- Background circular blur element -->
         <div class="absolute -left-32 top-1/2 -translate-y-1/2 w-96 h-96 bg-brand-subtle/30 rounded-full filter blur-3xl pointer-events-none"></div>
         <div class="absolute -right-32 top-0 w-96 h-96 bg-brand-light/40 rounded-full filter blur-3xl pointer-events-none"></div>
@@ -347,67 +396,43 @@ include 'includes/navbar.php';
                 
                 <!-- Navigation Buttons -->
                 <div class="flex gap-3 mt-6 md:mt-0">
-                    <button class="w-12 h-12 rounded-full border border-brand-primary/20 text-brand-primary hover:bg-brand-primary hover:text-white transition-all duration-300 flex items-center justify-center focus:outline-none hover:shadow-lg" aria-label="Previous Project">
+                    <button id="project-prev" @click="prev()" class="w-12 h-12 rounded-full border border-brand-primary/20 text-brand-primary hover:bg-brand-primary hover:text-white transition-all duration-300 flex items-center justify-center focus:outline-none hover:shadow-lg" aria-label="Previous Project">
                         <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M15.75 19.5L8.25 12l7.5-7.5"/></svg>
                     </button>
-                    <button class="w-12 h-12 rounded-full border border-brand-primary/20 text-brand-primary hover:bg-brand-primary hover:text-white transition-all duration-300 flex items-center justify-center focus:outline-none hover:shadow-lg" aria-label="Next Project">
+                    <button id="project-next" @click="next()" class="w-12 h-12 rounded-full border border-brand-primary/20 text-brand-primary hover:bg-brand-primary hover:text-white transition-all duration-300 flex items-center justify-center focus:outline-none hover:shadow-lg" aria-label="Next Project">
                         <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M8.25 4.5l7.5 7.5-7.5 7.5"/></svg>
                     </button>
                 </div>
             </div>
 
-            <!-- Projects Carousel Grid -->
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                
-                <!-- Project 1: Watergarden -->
-                <div @click="activeImage = 'assets/images/projects/watergarden_sigiriya.jpg'; open = true" class="group relative rounded-2xl overflow-hidden shadow-lg h-[420px] border border-gray-200/20 hover:shadow-2xl transition-all duration-500 cursor-pointer transform hover:-translate-y-1.5">
-                    <img src="assets/images/projects/watergarden_sigiriya.jpg" alt="Water Garden Sigiriya" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-out">
-                    <div class="absolute inset-0 bg-gradient-to-t from-brand-dark/95 via-brand-dark/45 to-transparent"></div>
-                    <div class="absolute bottom-6 left-6 right-6 text-left flex items-end justify-between gap-4">
-                        <div class="space-y-1">
-                            <span class="text-brand-gold text-[10px] font-bold uppercase tracking-[0.2em] block">Lush Garden Design</span>
-                            <h3 class="text-white font-bold text-xl md:text-2xl font-display group-hover:text-brand-gold transition-colors duration-300">Water Garden</h3>
-                            <p class="text-gray-300 text-xs font-light tracking-wide">Water Garden - Sigiriya</p>
+            <!-- Projects Carousel Slider -->
+            <div class="overflow-hidden -mx-4">
+                <div class="flex transition-transform duration-500 ease-out"
+                     :style="`transform: translateX(-${currentIndex * (100 / (window.innerWidth >= 768 ? 3 : 1))}%);`"
+                     class="w-full">
+                    
+                    <template x-for="project in projects" :key="project.title">
+                        <div class="w-full md:w-1/3 flex-shrink-0 px-4">
+                            <div @click="activeImage = project.image; open = true" class="group relative rounded-2xl overflow-hidden shadow-lg h-[420px] border border-gray-200/20 hover:shadow-2xl transition-all duration-500 cursor-pointer transform hover:-translate-y-1.5">
+                                <img :src="project.image" :alt="project.title" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-out">
+                                <div class="absolute inset-0 bg-gradient-to-t from-brand-dark/95 via-brand-dark/45 to-transparent"></div>
+                                <div class="absolute bottom-6 left-6 right-6 text-left flex items-end justify-between gap-4">
+                                    <div class="space-y-1">
+                                        <span class="text-brand-gold text-[10px] font-bold uppercase tracking-[0.2em] block" x-text="project.tag"></span>
+                                        <h3 class="text-white font-bold text-xl md:text-2xl font-display group-hover:text-brand-gold transition-colors duration-300" x-text="project.title"></h3>
+                                        <p class="text-gray-300 text-xs font-light tracking-wide" x-text="project.subtitle"></p>
+                                    </div>
+                                    <div class="w-9 h-9 rounded-full border border-white/20 flex items-center justify-center text-white opacity-0 group-hover:opacity-100 group-hover:bg-brand-gold group-hover:text-brand-dark group-hover:border-brand-gold transition-all duration-300">
+                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25"/></svg>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
-                        <div class="w-9 h-9 rounded-full border border-white/20 flex items-center justify-center text-white opacity-0 group-hover:opacity-100 group-hover:bg-brand-gold group-hover:text-brand-dark group-hover:border-brand-gold transition-all duration-300">
-                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25"/></svg>
-                        </div>
-                    </div>
-                </div>
+                    </template>
 
-                <!-- Project 2: Anilana Nilaveli -->
-                <div @click="activeImage = 'assets/images/projects/nilaweli.jpg'; open = true" class="group relative rounded-2xl overflow-hidden shadow-lg h-[420px] border border-gray-200/20 hover:shadow-2xl transition-all duration-500 cursor-pointer transform hover:-translate-y-1.5">
-                    <img src="assets/images/projects/nilaweli.jpg" alt="Anilana Nilaveli resort garden" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-out">
-                    <div class="absolute inset-0 bg-gradient-to-t from-brand-dark/95 via-brand-dark/45 to-transparent"></div>
-                    <div class="absolute bottom-6 left-6 right-6 text-left flex items-end justify-between gap-4">
-                        <div class="space-y-1">
-                            <span class="text-brand-gold text-[10px] font-bold uppercase tracking-[0.2em] block">Coastal Landscaping</span>
-                            <h3 class="text-white font-bold text-xl md:text-2xl font-display group-hover:text-brand-gold transition-colors duration-300">Anilana Nilaveli</h3>
-                            <p class="text-gray-300 text-xs font-light tracking-wide">Anilana - Nilaveli Resort</p>
-                        </div>
-                        <div class="w-9 h-9 rounded-full border border-white/20 flex items-center justify-center text-white opacity-0 group-hover:opacity-100 group-hover:bg-brand-gold group-hover:text-brand-dark group-hover:border-brand-gold transition-all duration-300">
-                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25"/></svg>
-                        </div>
-                    </div>
                 </div>
-
-                <!-- Project 3: Port City -->
-                <div @click="activeImage = 'assets/images/projects/port_city.jpg'; open = true" class="group relative rounded-2xl overflow-hidden shadow-lg h-[420px] border border-gray-200/20 hover:shadow-2xl transition-all duration-500 cursor-pointer transform hover:-translate-y-1.5">
-                    <img src="assets/images/projects/port_city.jpg" alt="Port City Colombo park development" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-out">
-                    <div class="absolute inset-0 bg-gradient-to-t from-brand-dark/95 via-brand-dark/45 to-transparent"></div>
-                    <div class="absolute bottom-6 left-6 right-6 text-left flex items-end justify-between gap-4">
-                        <div class="space-y-1">
-                            <span class="text-brand-gold text-[10px] font-bold uppercase tracking-[0.2em] block">Urban Park Architecture</span>
-                            <h3 class="text-white font-bold text-xl md:text-2xl font-display group-hover:text-brand-gold transition-colors duration-300">Port City</h3>
-                            <p class="text-gray-300 text-xs font-light tracking-wide">Port City - Colombo</p>
-                        </div>
-                        <div class="w-9 h-9 rounded-full border border-white/20 flex items-center justify-center text-white opacity-0 group-hover:opacity-100 group-hover:bg-brand-gold group-hover:text-brand-dark group-hover:border-brand-gold transition-all duration-300">
-                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25"/></svg>
-                        </div>
-                    </div>
-                </div>
-
             </div>
+
         </div>
 
         <!-- Lightbox Modal -->

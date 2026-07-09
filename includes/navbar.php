@@ -1,5 +1,5 @@
 <!-- Navigation Menu Bar -->
-<div x-data="{ open: false, activeDropdown: null, scrolled: false, showSearch: false }" 
+<header x-data="{ open: false, activeDropdown: null, scrolled: false, showSearch: false }" 
      @scroll.window="scrolled = (window.pageYOffset > 50)"
      class="sticky top-0 z-50 transition-all duration-300">
     <!-- Sticky Nav Wrapper -->
@@ -98,7 +98,8 @@
                 <div class="flex items-center gap-3">
                     <!-- Search Trigger & Slide-out Input -->
                     <div class="flex items-center gap-2 relative">
-                        <button @click="showSearch = !showSearch" 
+                        <button id="search-toggle"
+                                @click="showSearch = !showSearch" 
                                 class="text-gray-700 hover:text-brand-accent p-2.5 rounded-full focus:outline-none transition-all duration-300 hover:bg-black/5" 
                                 aria-label="Toggle Search">
                             <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
@@ -123,7 +124,8 @@
 
                     <!-- Mobile Menu Button -->
                     <div class="md:hidden flex items-center">
-                        <button @click="open = !open" class="inline-flex items-center justify-center p-2 rounded-lg text-gray-800 hover:text-brand-accent focus:outline-none transition-all duration-300 hover:bg-black/5" aria-expanded="false">
+                        <button id="mobile-menu-toggle"
+                                @click="open = !open" class="inline-flex items-center justify-center p-2 rounded-lg text-gray-800 hover:text-brand-accent focus:outline-none transition-all duration-300 hover:bg-black/5" aria-expanded="false">
                             <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" x-show="!open" />
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" x-show="open" style="display: none;" />
@@ -197,4 +199,4 @@
             </svg>
         </div>
     </nav>
-</div>
+</header>

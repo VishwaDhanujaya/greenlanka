@@ -1,5 +1,6 @@
 <?php 
-$pageTitle = "Garden Maintenance";
+$pageTitle = "Professional Garden Maintenance & Horticultural Care";
+$metaDesc = "Protect your outdoor spaces with Green Lanka's expert garden maintenance. We offer lawn mowing, trimming, soil fertilization, and irrigation monitoring.";
 $subheroTitle = "Garden Maintenance";
 $subheroBreadcrumb = "Garden Maintenance";
 include 'includes/head.php'; 

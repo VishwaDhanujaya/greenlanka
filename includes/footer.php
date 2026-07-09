@@ -8,7 +8,8 @@
     <div x-data="{ show: false }" 
          @scroll.window="show = (window.pageYOffset > 500)"
          class="fixed bottom-6 right-6 z-40">
-        <button x-show="show" 
+        <button id="back-to-top"
+                x-show="show" 
                 @click="window.scrollTo({ top: 0, behavior: 'smooth' })"
                 x-transition:enter="transition ease-out duration-300"
                 x-transition:enter-start="opacity-0 translate-y-4"
