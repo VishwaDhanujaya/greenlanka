@@ -130,10 +130,32 @@ include 'includes/subhero.php';
                     submitForm() {
                         if (this.name && this.email && this.message) {
                             this.isSubmitting = true;
-                            setTimeout(() => {
+                            fetch('submit-contact.php', {
+                                method: 'POST',
+                                headers: {
+                                    'Content-Type': 'application/json'
+                                },
+                                body: JSON.stringify({
+                                    name: this.name,
+                                    email: this.email,
+                                    phone: this.phone,
+                                    subject: this.subject,
+                                    message: this.message
+                                })
+                            })
+                            .then(response => response.json())
+                            .then(data => {
                                 this.isSubmitting = false;
-                                this.isSuccess = true;
-                            }, 1500);
+                                if (data.success) {
+                                    this.isSuccess = true;
+                                } else {
+                                    alert(data.message || 'Something went wrong. Please try again.');
+                                }
+                            })
+                            .catch(error => {
+                                this.isSubmitting = false;
+                                alert('Network error. Please try again later.');
+                            });
                         }
                     },
                     resetForm() {
