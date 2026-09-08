@@ -9,8 +9,8 @@
             
             <!-- Col 1: Brand & Bio (4 cols) -->
             <div class="lg:col-span-4 space-y-6 text-left">
-                <a href="./" class="inline-block">
-                    <img src="assets/images/common/logo.png" alt="Green Lanka" class="h-20 sm:h-24 w-auto object-contain rounded-xl bg-white p-2 shadow-md hover:scale-105 transition-transform duration-300">
+                <a href="./" class="inline-block" aria-label="Green Lanka Homepage">
+                    <img src="assets/images/common/logo.png" alt="Green Lanka Group" class="h-16 sm:h-20 md:h-24 w-auto max-h-24 object-contain rounded-2xl bg-white p-2.5 sm:p-3 shadow-md hover:scale-105 transition-transform duration-300 select-none">
                 </a>
                 <p class="text-xs sm:text-sm text-gray-400 font-light leading-relaxed">
                     Sri Lanka's premier authority in End-to-End Landscape Consultation, Design Development, and Turnkey Landscape Construction with proven delivery excellence.

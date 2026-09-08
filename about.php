@@ -27,8 +27,8 @@ include 'includes/subhero.php';
                 
                 <!-- Left Column (Brand Logo Container) -->
                 <div class="lg:col-span-5 flex justify-center items-center">
-                    <div class="bg-white rounded-3xl shadow-xl hover:shadow-2xl border border-gray-100 p-8 flex items-center justify-center transition-all duration-500 w-full max-w-sm aspect-square">
-                        <img src="assets/images/common/logo.png" alt="Greenlanka Group" class="w-full h-full object-contain transform hover:scale-105 transition-transform duration-500">
+                    <div class="bg-white rounded-3xl shadow-xl hover:shadow-2xl border border-gray-100/80 p-6 sm:p-8 md:p-10 flex items-center justify-center transition-all duration-500 w-full max-w-[280px] sm:max-w-xs md:max-w-sm aspect-square mx-auto">
+                        <img src="assets/images/common/logo.png" alt="Greenlanka Group" class="w-full h-full object-contain max-h-[200px] sm:max-h-[260px] transform hover:scale-105 transition-transform duration-500 select-none">
                     </div>
                 </div>
 
