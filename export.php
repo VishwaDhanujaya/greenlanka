@@ -36,7 +36,7 @@ include 'includes/subhero.php';
                     
                     <div class="space-y-6 text-gray-600 text-sm sm:text-base leading-relaxed font-light">
                         <p class="border-l-4 border-brand-accent/30 pl-4 py-1">
-                            We are fully specialized in the packing and shipping of high-quality live plants and root-balled trees by sea and air freight worldwide from our own nurseries in Sri Lanka.
+                            We are fully specialized in the packing and shipping of high-quality live plants and root-balled trees by sea and air freight worldwide from our facilities in Sri Lanka.
                         </p>
                         <p>
                             As an exporter we meet exporters and importing country’s requirements and provide export compliant goods for inspection.

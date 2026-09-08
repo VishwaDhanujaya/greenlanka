@@ -1,6 +1,6 @@
 <?php 
-$pageTitle = "Luxury Garden Designs & Landscaping Concepts";
-$metaDesc = "Explore 12 curated luxury garden concepts, including formal, Japanese, water, rooftop, courtyard, and compound designs tailored by Green Lanka in Sri Lanka.";
+$pageTitle = "Landscape Design & Development Portfolio | Green Lanka";
+$metaDesc = "Explore curated luxury landscape designs developed by Green Lanka. As premier Landscape Consultants and Design Developers, we create harmonious outdoor spaces.";
 $subheroTitle = "Garden Designs";
 $subheroBreadcrumb = "Garden Designs";
 include 'includes/head.php'; 
@@ -23,7 +23,7 @@ include 'includes/subhero.php';
 
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10 space-y-6">
             <div>
-                <span class="text-xs font-bold tracking-[0.25em] text-brand-accent uppercase block">OUR PRODUCTS</span>
+                <span class="text-xs font-bold tracking-[0.25em] text-brand-accent uppercase block">DESIGN DEVELOPMENT</span>
                 <h2 class="text-3.5xl sm:text-4.5xl font-bold text-brand-dark leading-[1.15] font-display uppercase tracking-wider mt-2">
                     GARDEN DESIGNS
                 </h2>
@@ -31,7 +31,7 @@ include 'includes/subhero.php';
             </div>
             
             <p class="text-gray-600 text-sm sm:text-base leading-relaxed font-light max-w-2xl mx-auto">
-                Discover our curated collection of luxury outdoor concepts. From geometric formal lawns to tranquil Japanese waterscapes, we design and deliver high-impact green spaces that harmonize with your architecture.
+                Discover how our professional landscaping services can enhance your home's curb appeal and value. As experienced Landscape Consultants and Design Developers, we craft curated luxury outdoor concepts from geometric formal lawns to tranquil Japanese waterscapes.
             </p>
         </div>
     </section>

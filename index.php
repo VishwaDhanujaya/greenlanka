@@ -1,6 +1,6 @@
 <?php 
-$pageTitle = "Largest Root Balled Tree Supplier in Sri Lanka";
-$metaDesc = "Green Lanka is Sri Lanka's leading and largest supplier of root-balled trees, nursery plants, turf grass, and garden accessories. Serving local & foreign clients since 1999.";
+$pageTitle = "Landscape Consultant, Design Developer & Contractor in Sri Lanka";
+$metaDesc = "Green Lanka Agri & Horticulture is Sri Lanka's leading Landscape Consultant, Design Developer, and Landscape Contractor.";
 include 'includes/head.php'; 
 include 'includes/topbar.php'; 
 include 'includes/navbar.php'; 
@@ -9,97 +9,136 @@ include 'includes/navbar.php';
 <!-- Main Content Area -->
 <main class="flex-grow overflow-hidden">
 
-    <!-- Section: Hero Slider -->
-    <section x-data="{ 
-        slides: [
-            {
-                image: 'assets/images/home/hero_nature_1.png',
-                tagline: '',
-                title: 'GREENLANKA',
-                subtitle: 'One stop for total garden solutions',
-                cta: 'Explore Products',
-                link: 'products'
-            },
-            {
-                image: 'assets/images/home/hero_nature_2.png',
-                tagline: '',
-                title: '82 ACRES OF NURSERY LAND',
-                subtitle: 'With a workforce of 160 personnel, our owned Nurseries are across 82 acres of land',
-                cta: 'View Our Projects',
-                link: 'projects'
-            },
-            {
-                image: 'assets/images/home/hero_nature_3.png',
-                tagline: '',
-                title: 'OVER 25 YEARS OF SERVICE EXCELLENCE',
-                subtitle: 'We have served local & foreign Happy customers over the past 25 years',
-                cta: 'Contact Us Now',
-                link: 'contact'
-            }
+    <?php
+    $heroSlides = [
+        [
+            'image' => 'assets/images/home/hero_nature_1.png',
+            'tagline' => 'END-TO-END LANDSCAPE CONSULTATION, DESIGN & CONSTRUCTION',
+            'title' => 'LANDSCAPE CONSULTANT & CONTRACTOR',
+            'subtitle' => 'Discover how our professional landscaping services can enhance your home\'s curb appeal and value.',
+            'cta' => 'Explore Landscaping',
+            'link' => 'garden-designs'
         ],
+        [
+            'image' => 'assets/images/home/hero_nature_2.png',
+            'tagline' => 'DESIGN DEVELOPMENT & CONTRACTING',
+            'title' => 'TURNKEY LANDSCAPE ARCHITECTURE',
+            'subtitle' => 'With a dedicated multidisciplinary team of landscape professionals, delivering world-class landscape contracting',
+            'cta' => 'View Our Projects',
+            'link' => 'projects'
+        ],
+        [
+            'image' => 'assets/images/home/hero_nature_3.png',
+            'tagline' => 'END-TO-END LANDSCAPE EXCELLENCE',
+            'title' => 'TOTAL OUTDOOR SPACE DEVELOPMENT',
+            'subtitle' => 'Guiding clients from visionary concept designs to turnkey landscape contracting across Locally & Internationally',
+            'cta' => 'Contact Us Now',
+            'link' => 'contact'
+        ]
+    ];
+    ?>
+
+    <!-- Dynamic Header Offset Measurement Script with ResizeObserver -->
+    <script>
+        function syncHeroViewportHeight() {
+            const topbar = document.getElementById('topbar');
+            const header = document.getElementById('site-header');
+            const topbarH = topbar ? topbar.getBoundingClientRect().height : 0;
+            const headerH = header ? header.getBoundingClientRect().height : 0;
+            const totalH = Math.round(topbarH + headerH);
+            document.documentElement.style.setProperty('--header-total-height', (totalH > 0 ? totalH : 100) + 'px');
+        }
+        
+        // Immediate and reactive listeners
+        if (window.ResizeObserver) {
+            const ro = new ResizeObserver(() => syncHeroViewportHeight());
+            document.addEventListener('DOMContentLoaded', () => {
+                const topbar = document.getElementById('topbar');
+                const header = document.getElementById('site-header');
+                if (topbar) ro.observe(topbar);
+                if (header) ro.observe(header);
+                syncHeroViewportHeight();
+            });
+        }
+        window.addEventListener('DOMContentLoaded', syncHeroViewportHeight);
+        window.addEventListener('load', syncHeroViewportHeight);
+        window.addEventListener('resize', syncHeroViewportHeight);
+        syncHeroViewportHeight();
+    </script>
+
+    <!-- Section: Hero Slider (Dynamic Perfect Viewport Height) -->
+    <section id="hero-slider" x-data="{ 
+        totalSlides: <?php echo count($heroSlides); ?>,
         activeSlide: 0,
-        next() { this.activeSlide = (this.activeSlide + 1) % this.slides.length },
-        prev() { this.activeSlide = (this.activeSlide - 1 + this.slides.length) % this.slides.length },
+        next() { this.activeSlide = (this.activeSlide + 1) % this.totalSlides },
+        prev() { this.activeSlide = (this.activeSlide - 1 + this.totalSlides) % this.totalSlides },
         init() {
             setInterval(() => this.next(), 8000);
         }
-    }" class="relative h-[550px] md:h-[750px] bg-brand-dark overflow-hidden">
+    }" class="relative w-full bg-brand-dark overflow-hidden flex flex-col justify-center"
+       style="height: calc(100vh - var(--header-total-height, 100px)); height: calc(100dvh - var(--header-total-height, 100px)); max-height: calc(100vh - var(--header-total-height, 100px)); max-height: calc(100dvh - var(--header-total-height, 100px));">
         
         <!-- Slides Wrapper -->
-        <template x-for="(slide, index) in slides" :key="index">
-            <div x-show="activeSlide === index"
+        <?php foreach ($heroSlides as $i => $slide): ?>
+            <div x-show="activeSlide === <?php echo $i; ?>"
                  x-transition:enter="transition ease-out duration-1000 transform"
                  x-transition:enter-start="opacity-0 scale-105"
                  x-transition:enter-end="opacity-100 scale-100"
                  x-transition:leave="transition ease-in duration-700 transform absolute inset-0"
                  x-transition:leave-start="opacity-100"
                  x-transition:leave-end="opacity-0"
-                 class="absolute inset-0 bg-cover bg-center"
-                 :style="`background-image: linear-gradient(to bottom, rgba(15, 35, 22, 0.85) 0%, rgba(15, 35, 22, 0.55) 50%, rgba(10, 20, 13, 0.9) 100%), url('${slide.image}');`"
-                 style="display: none;">
+                 class="absolute inset-0 bg-cover bg-center <?php echo $i > 0 ? 'hidden' : ''; ?>"
+                 :class="{ 'hidden': false }"
+                 style="background-image: linear-gradient(to bottom, rgba(15, 35, 22, 0.85) 0%, rgba(15, 35, 22, 0.55) 50%, rgba(10, 20, 13, 0.9) 100%), url('<?php echo $slide['image']; ?>'); <?php if ($i > 0) echo 'display: none;'; ?>">
                 
-                <!-- Content Overlay -->
-                <div class="h-full max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col justify-center items-center text-center relative z-20">
-                    <span x-show="slide.tagline" x-text="slide.tagline"
-                          class="text-brand-gold font-bold tracking-[0.3em] text-xs sm:text-sm uppercase mb-4 animate-fade-in block">
+                <!-- Content Overlay with fluid scaling -->
+                <div class="h-full w-full max-w-4xl lg:max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col justify-center items-center text-center relative z-20 py-2 sm:py-4 my-auto">
+                    <?php if (!empty($slide['tagline'])): ?>
+                    <span class="text-brand-gold font-bold tracking-[0.2em] sm:tracking-[0.25em] text-[9px] sm:text-xs md:text-sm uppercase mb-1 sm:mb-2 animate-fade-in block">
+                        <?php echo $slide['tagline']; ?>
                     </span>
-                    <h2 class="text-white text-4xl sm:text-6xl md:text-7xl font-bold tracking-wide leading-[1.1] max-w-4xl uppercase font-display drop-shadow-md">
-                        <span x-text="slide.title"></span>
+                    <?php endif; ?>
+                    
+                    <h2 class="text-white text-2xl sm:text-3.5xl md:text-4.5xl lg:text-5.5xl xl:text-6xl font-bold tracking-wide leading-[1.12] sm:leading-[1.1] max-w-4xl uppercase font-display drop-shadow-md">
+                        <?php echo $slide['title']; ?>
                     </h2>
-                    <div class="h-[2px] bg-brand-gold/60 w-24 mx-auto my-6 animate-pulse"></div>
-                    <p class="text-gray-200 text-base sm:text-xl md:text-2xl font-light tracking-wide max-w-3xl leading-relaxed font-sans mb-10 drop-shadow-sm">
-                        <span x-text="slide.subtitle"></span>
+                    
+                    <div class="h-[2px] bg-brand-gold/60 w-10 sm:w-16 md:w-20 mx-auto my-1.5 sm:my-2.5 md:my-3 animate-pulse"></div>
+                    
+                    <p class="text-gray-200 text-[11px] sm:text-xs md:text-sm lg:text-base font-light tracking-wide max-w-2xl leading-relaxed font-sans mb-3 sm:mb-5 md:mb-6 drop-shadow-sm px-2 line-clamp-3 sm:line-clamp-none">
+                        <?php echo $slide['subtitle']; ?>
                     </p>
+                    
                     <div class="flex justify-center">
-                        <a :href="slide.link" 
-                           class="inline-flex items-center gap-3 bg-brand-gold hover:bg-white text-brand-dark hover:text-brand-primary font-bold px-8 py-4 rounded-xl shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-0.5 group/btn">
-                            <span x-text="slide.cta"></span>
-                            <svg class="w-4 h-4 transform group-hover/btn:translate-x-1 transition-transform duration-300" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                        <a href="<?php echo $slide['link']; ?>" 
+                           class="inline-flex items-center gap-2 bg-brand-gold hover:bg-white text-brand-dark hover:text-brand-primary font-bold text-[11px] sm:text-xs md:text-sm px-4 py-2 sm:px-6 sm:py-3 rounded-xl shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-0.5 group/btn">
+                            <span><?php echo $slide['cta']; ?></span>
+                            <svg class="w-3.5 h-3.5 transform group-hover/btn:translate-x-1 transition-transform duration-300" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/>
                             </svg>
                         </a>
                     </div>
                 </div>
             </div>
-        </template>
+        <?php endforeach; ?>
 
         <!-- Slider Navigation Controls -->
         <!-- Left Arrow -->
-        <button @click="prev()" class="absolute left-6 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full border border-white/20 text-white flex items-center justify-center hover:bg-white hover:text-brand-dark hover:border-white transition-all duration-300 focus:outline-none z-30 bg-black/10 hover:scale-105" aria-label="Previous Slide">
-            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5"/></svg>
+        <button @click="prev()" class="absolute left-2 sm:left-4 md:left-6 top-1/2 -translate-y-1/2 w-7 h-7 sm:w-10 sm:h-10 rounded-full border border-white/20 text-white flex items-center justify-center hover:bg-white hover:text-brand-dark hover:border-white transition-all duration-300 focus:outline-none z-30 bg-black/20 hover:scale-105" aria-label="Previous Slide">
+            <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5"/></svg>
         </button>
         <!-- Right Arrow -->
-        <button @click="next()" class="absolute right-6 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full border border-white/20 text-white flex items-center justify-center hover:bg-white hover:text-brand-dark hover:border-white transition-all duration-300 focus:outline-none z-30 bg-black/10 hover:scale-105" aria-label="Next Slide">
-            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5"/></svg>
+        <button @click="next()" class="absolute right-2 sm:right-4 md:right-6 top-1/2 -translate-y-1/2 w-7 h-7 sm:w-10 sm:h-10 rounded-full border border-white/20 text-white flex items-center justify-center hover:bg-white hover:text-brand-dark hover:border-white transition-all duration-300 focus:outline-none z-30 bg-black/20 hover:scale-105" aria-label="Next Slide">
+            <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5"/></svg>
         </button>
 
         <!-- Slide Indicators (Luxury Line Style) -->
-        <div class="absolute bottom-12 left-0 right-0 flex justify-center gap-3.5 z-30">
-            <template x-for="(slide, index) in slides" :key="index">
-                <button @click="activeSlide = index" 
+        <div class="absolute bottom-2.5 sm:bottom-4 md:bottom-5 left-0 right-0 flex justify-center gap-2 sm:gap-3 z-30">
+            <?php for ($i = 0; $i < count($heroSlides); $i++): ?>
+                <button @click="activeSlide = <?php echo $i; ?>" 
                         class="h-1 rounded-full transition-all duration-500 focus:outline-none" 
-                        :class="activeSlide === index ? 'w-10 bg-brand-gold' : 'w-5 bg-white/30 hover:bg-white/60'"></button>
-            </template>
+                        :class="activeSlide === <?php echo $i; ?> ? 'w-6 sm:w-8 md:w-10 bg-brand-gold' : 'w-3 sm:w-4 md:w-5 bg-white/30 hover:bg-white/60'"></button>
+            <?php endfor; ?>
         </div>
     </section>
 
@@ -120,14 +159,14 @@ include 'includes/navbar.php';
                     <div class="space-y-3">
                         <span class="text-xs font-bold tracking-[0.25em] text-brand-accent uppercase block">WELCOME TO GREENLANKA</span>
                         <h1 class="text-3.5xl sm:text-4.5xl lg:text-5xl font-bold text-brand-dark leading-[1.15] font-display">
-                            Greenlanka is the <br>
-                            <span class="font-accent text-brand-accent italic font-normal">Largest Root Balled</span> Tree Supplier in Sri Lanka
+                            Landscape <br>
+                            <span class="font-accent text-brand-accent italic font-normal">Consultant, Design Developer</span> & Contractor
                         </h1>
                         <img src="assets/images/common/separator.png" alt="separator" class="h-auto w-24 mt-4 object-contain">
                     </div>
                     
                     <p class="text-gray-600 text-base md:text-lg leading-relaxed font-light">
-                        We are armed with our owned nurseries across 82 acres and over 160 workforce enabling us to positioned as Sri Lanka’s largest supplier of widest varieties of Root balled trees, Ground covers & other plants. Over 25 years we have served clients from private residences owners to mega developers and delivered outdoor spaces with 100% guaranteed satisfaction.
+                        GREENLANKA AGRI & HORTICULTURE (PVT) LTD is Sri Lanka’s premier authority in total outdoor environment creation. Operating as a Professional <strong>Landscape Consultant</strong>, visionary <strong>Design Developer</strong>, and turnkey <strong>Landscape Contractor</strong>.
                     </p>
                     
                     <!-- Callout Accent Box (Luxury Green Card) -->
@@ -139,9 +178,9 @@ include 'includes/navbar.php';
                             </svg>
                         </div>
                         <div>
-                            <h4 class="font-bold text-lg text-brand-light mb-1">Our Brand Goal</h4>
+                            <h4 class="font-bold text-lg text-brand-light mb-1">Our Core Pillars</h4>
                             <p class="text-xs text-brand-subtle leading-relaxed font-light italic">
-                                &ldquo;Our goal is to add real value by creating greener environments where people can thrive&rdquo;
+                                &ldquo;Strategic Landscape Consultancy • Visionary Design Development • Master Turnkey Contracting&rdquo;
                             </p>
                         </div>
                     </div>
@@ -155,16 +194,38 @@ include 'includes/navbar.php';
                     
                     <!-- Main Image Frame -->
                     <div class="relative z-10 rounded-2xl overflow-hidden shadow-2xl border border-white hover:scale-[1.01] transition-transform duration-500 w-full">
-                        <img src="assets\images\home\welcome.jpg" alt="Root Balled Tree Plantation" class="w-full h-[450px] object-cover">
+                        <img src="assets\images\home\welcome.jpg" alt="Landscape Architecture & Development" class="w-full h-[480px] sm:h-[500px] object-cover">
                         
-                        <!-- Floating Glassmorphic Stat Badge -->
-                        <div class="absolute bottom-6 left-6 right-6 sm:right-auto bg-white/90 backdrop-blur-md px-6 py-4 rounded-2xl shadow-2xl border border-white/20 flex items-center gap-4 hover:scale-105 transition-transform duration-300">
-                            <div class="w-10 h-10 bg-brand-primary/10 rounded-xl flex items-center justify-center text-brand-primary">
-                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M12 3v18M3 12h18"/></svg>
+                        <!-- Floating Glassmorphic Stat & Strengths Badge -->
+                        <div class="absolute bottom-5 left-5 right-5 bg-white/95 backdrop-blur-md p-5 sm:p-6 rounded-2xl shadow-2xl border border-white/40 transition-all duration-300">
+                            <div class="flex items-center gap-3.5 pb-3 border-b border-gray-100">
+                                <div class="w-10 h-10 bg-brand-primary/10 rounded-xl flex items-center justify-center text-brand-primary flex-shrink-0">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                                </div>
+                                <div>
+                                    <span class="text-brand-primary font-bold text-xl sm:text-2xl tracking-tight block font-display leading-none mb-1">Why Choose Us?</span>
+                                    <span class="text-gray-500 text-[10px] font-bold tracking-wider uppercase block leading-none">Landscape Development</span>
+                                </div>
                             </div>
-                            <div>
-                                <span class="text-brand-primary font-bold text-2xl tracking-tight block font-display leading-none mb-1">82+ Acres</span>
-                                <span class="text-gray-500 text-[10px] font-bold tracking-wider uppercase block leading-none">Owned Nurseries stock</span>
+                            
+                            <!-- 4 Main Strengths Grid -->
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2.5 pt-3">
+                                <div class="flex items-center gap-2">
+                                    <span class="w-2 h-2 rounded-full bg-brand-accent flex-shrink-0"></span>
+                                    <span class="text-xs font-semibold text-brand-dark">Professional Team Services</span>
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <span class="w-2 h-2 rounded-full bg-brand-accent flex-shrink-0"></span>
+                                    <span class="text-xs font-semibold text-brand-dark">Quality End Result</span>
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <span class="w-2 h-2 rounded-full bg-brand-accent flex-shrink-0"></span>
+                                    <span class="text-xs font-semibold text-brand-dark">On-Time Services</span>
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <span class="w-2 h-2 rounded-full bg-brand-accent flex-shrink-0"></span>
+                                    <span class="text-xs font-semibold text-brand-dark">Trusted After Sales Services</span>
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -174,62 +235,241 @@ include 'includes/navbar.php';
         </div>
     </section>
 
-    <!-- Section: Product Categories (Circular cards) -->
-    <section id="products" class="py-24 bg-[#f9fbf9] border-t border-b border-gray-100">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+    <!-- Section: Core Services & Specialties -->
+    <section id="services" class="py-24 bg-[#f9fbf9] border-t border-b border-gray-100 relative overflow-hidden">
+        <!-- Ambient decorative blur background -->
+        <div class="absolute -right-64 top-1/4 w-128 h-128 bg-brand-subtle/30 rounded-full filter blur-3xl pointer-events-none"></div>
+        <div class="absolute -left-64 bottom-1/4 w-128 h-128 bg-brand-light/40 rounded-full filter blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
             
             <div class="mb-16">
-                <span class="text-xs font-bold tracking-[0.25em] text-brand-accent uppercase block">WHAT WE DO</span>
-                <h2 class="text-3xl sm:text-4.5xl font-bold text-brand-dark mt-2 font-display uppercase tracking-wider">OUR PRODUCTS</h2>
+                <span class="text-xs font-bold tracking-[0.25em] text-brand-accent uppercase block">LANDSCAPING ENGINEERING & CONSULTANCY</span>
+                <h2 class="text-3xl sm:text-4.5xl font-bold text-brand-dark mt-2 font-display uppercase tracking-wider">OUR CORE SERVICES</h2>
                 <img src="assets/images/common/separator.png" alt="separator" class="h-auto w-20 mx-auto mt-4 object-contain">
+                <p class="text-gray-500 text-sm sm:text-base leading-relaxed font-light max-w-2xl mx-auto mt-4">
+                    Providing end-to-end technical mastery from preliminary environmental consultation and landscape architecture to BOQ cost engineering, civil earthworks, and global logistics.
+                </p>
             </div>
 
-            <!-- Categories Grid -->
-            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-12 max-w-5xl mx-auto">
+            <!-- Core Services Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 text-left">
                 
-                <!-- Category 1: Plants -->
-                <a href="products#nursery-plants" class="group flex flex-col items-center">
-                    <div class="p-2 rounded-full border border-gray-200/80 group-hover:border-brand-gold/60 transition-all duration-500 transform group-hover:scale-105">
-                        <div class="relative w-36 h-36 sm:w-44 sm:h-44 rounded-full overflow-hidden border border-white shadow-md group-hover:shadow-2xl transition-all duration-500">
-                            <img src="assets/images/products/nursery_plants.jpg" alt="Plants" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-out">
-                            <div class="absolute inset-0 bg-brand-dark/10 group-hover:bg-transparent transition-all duration-300"></div>
+                <!-- 1. Landscape Consultation -->
+                <div class="group bg-white rounded-3xl p-8 border border-gray-100 shadow-sm hover:shadow-2xl hover:border-brand-gold/40 hover:-translate-y-2 transition-all duration-500 ease-out flex flex-col justify-between relative overflow-hidden">
+                    <div class="absolute top-0 left-0 w-full h-1.5 bg-gradient-to-r from-brand-accent to-brand-primary transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left"></div>
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <div class="w-14 h-14 bg-brand-subtle rounded-2xl flex items-center justify-center text-brand-primary group-hover:bg-brand-primary group-hover:text-white transition-all duration-300 shadow-inner">
+                                <!-- Compass / Advisory Icon -->
+                                <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9 9 0 100-18 9 9 0 000 18z"/>
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M18.364 5.636l-3.536 9.192-9.192 3.536 3.536-9.192 9.192-3.536z"/>
+                                </svg>
+                            </div>
+                            <span class="bg-brand-primary/10 text-brand-primary text-[10px] font-bold tracking-wider uppercase px-3 py-1 rounded-full">
+                                Strategic Advisory
+                            </span>
                         </div>
+                        <h3 class="font-display font-bold text-xl text-brand-dark group-hover:text-brand-primary transition-colors duration-300">
+                            Landscape Consultation
+                        </h3>
+                        <p class="text-xs sm:text-sm text-gray-500 font-light leading-relaxed">
+                            Comprehensive site assessments, ecological analysis, soil composition optimization, and strategic environmental guidance for developers, architects, and estate owners.
+                        </p>
                     </div>
-                    <h3 class="mt-6 font-bold text-xs sm:text-sm tracking-widest uppercase text-brand-dark group-hover:text-brand-accent transition-colors duration-300 font-display">Plants</h3>
-                </a>
+                    <div class="pt-6 mt-6 border-t border-gray-50 flex items-center justify-between">
+                        <a href="contact?subject=Inquiry about Landscape Consultation" class="inline-flex items-center gap-2 text-xs font-bold tracking-widest text-brand-accent group-hover:text-brand-primary uppercase transition-colors">
+                            <span>Inquire Now</span>
+                            <svg class="w-3.5 h-3.5 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg>
+                        </a>
+                    </div>
+                </div>
 
-                <!-- Category 2: Furniture -->
-                <a href="products#cement-garden-ware" class="group flex flex-col items-center">
-                    <div class="p-2 rounded-full border border-gray-200/80 group-hover:border-brand-gold/60 transition-all duration-500 transform group-hover:scale-105">
-                        <div class="relative w-36 h-36 sm:w-44 sm:h-44 rounded-full overflow-hidden border border-white shadow-md group-hover:shadow-2xl transition-all duration-500">
-                            <img src="https://images.unsplash.com/photo-1581428982868-e410dd047a90?w=500&auto=format&fit=crop&q=80" alt="Furniture" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-out">
-                            <div class="absolute inset-0 bg-brand-dark/10 group-hover:bg-transparent transition-all duration-300"></div>
+                <!-- 2. Landscape Architecture & Design -->
+                <div class="group bg-white rounded-3xl p-8 border border-gray-100 shadow-sm hover:shadow-2xl hover:border-brand-gold/40 hover:-translate-y-2 transition-all duration-500 ease-out flex flex-col justify-between relative overflow-hidden">
+                    <div class="absolute top-0 left-0 w-full h-1.5 bg-gradient-to-r from-brand-accent to-brand-primary transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left"></div>
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <div class="w-14 h-14 bg-brand-subtle rounded-2xl flex items-center justify-center text-brand-primary group-hover:bg-brand-primary group-hover:text-white transition-all duration-300 shadow-inner">
+                                <!-- Architecture / Design Icon -->
+                                <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M9.53 16.122a3 3 0 00-5.78 1.128 2.25 2.25 0 01-2.4 2.245 4.5 4.5 0 008.4-2.245c0-.399-.078-.78-.22-1.128zm0 0a15.998 15.998 0 003.388-1.62m-5.043-.025a15.994 15.994 0 011.622-3.395m3.42 3.42a15.995 15.995 0 004.764-4.648l3.876-5.814a1.151 1.151 0 00-1.597-1.597L14.146 6.32a15.996 15.996 0 00-4.649 4.763m3.42 3.42a6.776 6.776 0 00-3.42-3.42"/>
+                                </svg>
+                            </div>
+                            <span class="bg-brand-gold/20 text-brand-dark text-[10px] font-bold tracking-wider uppercase px-3 py-1 rounded-full">
+                                Design Development
+                            </span>
                         </div>
+                        <h3 class="font-display font-bold text-xl text-brand-dark group-hover:text-brand-primary transition-colors duration-300">
+                            Landscape Architecture & Design
+                        </h3>
+                        <p class="text-xs sm:text-sm text-gray-500 font-light leading-relaxed">
+                            Visionary 2D/3D master plans, spatial layout development, water features, luxury courtyard concepts, and bespoke outdoor living environments that harmonize with architecture.
+                        </p>
                     </div>
-                    <h3 class="mt-6 font-bold text-xs sm:text-sm tracking-widest uppercase text-brand-dark group-hover:text-brand-accent transition-colors duration-300 font-display">Furniture</h3>
-                </a>
+                    <div class="pt-6 mt-6 border-t border-gray-50 flex items-center justify-between">
+                        <a href="garden-designs" class="inline-flex items-center gap-2 text-xs font-bold tracking-widest text-brand-accent group-hover:text-brand-primary uppercase transition-colors">
+                            <span>View Designs</span>
+                            <svg class="w-3.5 h-3.5 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg>
+                        </a>
+                    </div>
+                </div>
 
-                <!-- Category 3: Pots -->
-                <a href="products#cement-garden-ware" class="group flex flex-col items-center">
-                    <div class="p-2 rounded-full border border-gray-200/80 group-hover:border-brand-gold/60 transition-all duration-500 transform group-hover:scale-105">
-                        <div class="relative w-36 h-36 sm:w-44 sm:h-44 rounded-full overflow-hidden border border-white shadow-md group-hover:shadow-2xl transition-all duration-500">
-                            <img src="assets/images/products/cement_garden.jpg" alt="Pots" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-out">
-                            <div class="absolute inset-0 bg-brand-dark/10 group-hover:bg-transparent transition-all duration-300"></div>
+                <!-- 3. BOQ and Quotations -->
+                <div class="group bg-white rounded-3xl p-8 border border-gray-100 shadow-sm hover:shadow-2xl hover:border-brand-gold/40 hover:-translate-y-2 transition-all duration-500 ease-out flex flex-col justify-between relative overflow-hidden">
+                    <div class="absolute top-0 left-0 w-full h-1.5 bg-gradient-to-r from-brand-accent to-brand-primary transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left"></div>
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <div class="w-14 h-14 bg-brand-subtle rounded-2xl flex items-center justify-center text-brand-primary group-hover:bg-brand-primary group-hover:text-white transition-all duration-300 shadow-inner">
+                                <!-- QS / Calculator / Document Icon -->
+                                <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z"/>
+                                </svg>
+                            </div>
+                            <span class="bg-brand-primary/10 text-brand-primary text-[10px] font-bold tracking-wider uppercase px-3 py-1 rounded-full">
+                                Cost Engineering & QS
+                            </span>
                         </div>
+                        <h3 class="font-display font-bold text-xl text-brand-dark group-hover:text-brand-primary transition-colors duration-300">
+                            BOQ and Quotations
+                        </h3>
+                        <p class="text-xs sm:text-sm text-gray-500 font-light leading-relaxed">
+                            Accurate quantity take-offs, transparent itemized Bill of Quantities (BOQ), tender valuation, cost engineering, and competitive commercial project estimation.
+                        </p>
                     </div>
-                    <h3 class="mt-6 font-bold text-xs sm:text-sm tracking-widest uppercase text-brand-dark group-hover:text-brand-accent transition-colors duration-300 font-display">Pots</h3>
-                </a>
+                    <div class="pt-6 mt-6 border-t border-gray-50 flex items-center justify-between">
+                        <a href="contact?subject=Request for BOQ and Quotations" class="inline-flex items-center gap-2 text-xs font-bold tracking-widest text-brand-accent group-hover:text-brand-primary uppercase transition-colors">
+                            <span>Request Quote</span>
+                            <svg class="w-3.5 h-3.5 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg>
+                        </a>
+                    </div>
+                </div>
 
-                <!-- Category 4: Pebbles & Paving -->
-                <a href="products#pebbles-stepping-stones" class="group flex flex-col items-center">
-                    <div class="p-2 rounded-full border border-gray-200/80 group-hover:border-brand-gold/60 transition-all duration-500 transform group-hover:scale-105">
-                        <div class="relative w-36 h-36 sm:w-44 sm:h-44 rounded-full overflow-hidden border border-white shadow-md group-hover:shadow-2xl transition-all duration-500">
-                            <img src="assets/images/products/pebbles_stepping.jpg" alt="Pebbles & Paving" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-out">
-                            <div class="absolute inset-0 bg-brand-dark/10 group-hover:bg-transparent transition-all duration-300"></div>
+                <!-- 4. Landscape Civil Work & Earthworks -->
+                <div class="group bg-white rounded-3xl p-8 border border-gray-100 shadow-sm hover:shadow-2xl hover:border-brand-gold/40 hover:-translate-y-2 transition-all duration-500 ease-out flex flex-col justify-between relative overflow-hidden">
+                    <div class="absolute top-0 left-0 w-full h-1.5 bg-gradient-to-r from-brand-accent to-brand-primary transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left"></div>
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <div class="w-14 h-14 bg-brand-subtle rounded-2xl flex items-center justify-center text-brand-primary group-hover:bg-brand-primary group-hover:text-white transition-all duration-300 shadow-inner">
+                                <!-- Civil / Earthworks / Construction Icon -->
+                                <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M11.42 15.17L17.25 21A2.67 2.67 0 0021 17.25l-5.83-5.83M11.42 15.17l2.496-3.03c.315-.384.74-.626 1.208-.766M11.42 15.17l-4.655 5.653a2.548 2.548 0 11-3.586-3.586l6.837-5.63m5.108-.233c.55-.164 1.163-.188 1.743-.07a4.5 4.5 0 004.486-6.32l-3.27 3.27-2.5-2.5 3.27-3.27a4.5 4.5 0 00-6.32 4.486c.118.58.094 1.193-.07 1.743"/>
+                                </svg>
+                            </div>
+                            <span class="bg-brand-primary/10 text-brand-primary text-[10px] font-bold tracking-wider uppercase px-3 py-1 rounded-full">
+                                Civil Engineering
+                            </span>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-brand-dark group-hover:text-brand-primary transition-colors duration-300">
+                            Landscape Civil Work & Earthworks
+                        </h3>
+                        <p class="text-xs sm:text-sm text-gray-500 font-light leading-relaxed">
+                            Ground contouring, retaining walls, hardscaping, pathway construction, site grading, outdoor drainage networks, and heavy specimen tree transplantation.
+                        </p>
+                    </div>
+                    <div class="pt-6 mt-6 border-t border-gray-50 flex items-center justify-between">
+                        <a href="contact?subject=Inquiry about Landscape Civil Work" class="inline-flex items-center gap-2 text-xs font-bold tracking-widest text-brand-accent group-hover:text-brand-primary uppercase transition-colors">
+                            <span>Inquire Now</span>
+                            <svg class="w-3.5 h-3.5 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 5. Landscape Irrigation -->
+                <div class="group bg-white rounded-3xl p-8 border border-gray-100 shadow-sm hover:shadow-2xl hover:border-brand-gold/40 hover:-translate-y-2 transition-all duration-500 ease-out flex flex-col justify-between relative overflow-hidden">
+                    <div class="absolute top-0 left-0 w-full h-1.5 bg-gradient-to-r from-brand-accent to-brand-primary transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left"></div>
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <div class="w-14 h-14 bg-brand-subtle rounded-2xl flex items-center justify-center text-brand-primary group-hover:bg-brand-primary group-hover:text-white transition-all duration-300 shadow-inner">
+                                <!-- Irrigation / Water Drops Icon -->
+                                <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386l-1.591 1.591M21 12h-2.25m-.386 6.364l-1.591-1.591M12 18.75V21m-4.773-4.227l-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0z"/>
+                                </svg>
+                            </div>
+                            <span class="bg-brand-primary/10 text-brand-primary text-[10px] font-bold tracking-wider uppercase px-3 py-1 rounded-full">
+                                Hydraulic Systems
+                            </span>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-brand-dark group-hover:text-brand-primary transition-colors duration-300">
+                            Landscape Irrigation
+                        </h3>
+                        <p class="text-xs sm:text-sm text-gray-500 font-light leading-relaxed">
+                            Automated drip and pop-up sprinkler networks, computerized zone control, hydraulic pressure optimization, rainwater recycling, and water-efficient irrigation management.
+                        </p>
+                    </div>
+                    <div class="pt-6 mt-6 border-t border-gray-50 flex items-center justify-between">
+                        <a href="maintenance" class="inline-flex items-center gap-2 text-xs font-bold tracking-widest text-brand-accent group-hover:text-brand-primary uppercase transition-colors">
+                            <span>Learn More</span>
+                            <svg class="w-3.5 h-3.5 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 6. Landscape Management & Maintenance -->
+                <div class="group bg-white rounded-3xl p-8 border border-gray-100 shadow-sm hover:shadow-2xl hover:border-brand-gold/40 hover:-translate-y-2 transition-all duration-500 ease-out flex flex-col justify-between relative overflow-hidden">
+                    <div class="absolute top-0 left-0 w-full h-1.5 bg-gradient-to-r from-brand-accent to-brand-primary transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left"></div>
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <div class="w-14 h-14 bg-brand-subtle rounded-2xl flex items-center justify-center text-brand-primary group-hover:bg-brand-primary group-hover:text-white transition-all duration-300 shadow-inner">
+                                <!-- Botanical Maintenance / Plant Care Icon -->
+                                <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v18m0-18C8.5 3 5.5 5.5 5.5 9c0 2.5 1.5 4.5 4 5.5V21M12 3c3.5 0 6.5 2.5 6.5 6 0 2.5-1.5 4.5-4 5.5V21"/>
+                                </svg>
+                            </div>
+                            <span class="bg-brand-gold/20 text-brand-dark text-[10px] font-bold tracking-wider uppercase px-3 py-1 rounded-full">
+                                Contracting & Care
+                            </span>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-brand-dark group-hover:text-brand-primary transition-colors duration-300">
+                            Landscape Management & Maintenance
+                        </h3>
+                        <p class="text-xs sm:text-sm text-gray-500 font-light leading-relaxed">
+                            Scheduled horticultural care, lawn dressing and turf manicuring, topiary pruning, organic soil fertilization, pest control, and lifetime property vitality preservation.
+                        </p>
+                    </div>
+                    <div class="pt-6 mt-6 border-t border-gray-50 flex items-center justify-between">
+                        <a href="maintenance" class="inline-flex items-center gap-2 text-xs font-bold tracking-widest text-brand-accent group-hover:text-brand-primary uppercase transition-colors">
+                            <span>Maintenance Care</span>
+                            <svg class="w-3.5 h-3.5 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 7. Export and Overseas Landscaping Works -->
+                <div class="group bg-gradient-to-br from-brand-dark to-[#163824] text-white rounded-3xl p-8 border border-brand-primary/20 shadow-xl hover:shadow-2xl hover:border-brand-gold/50 hover:-translate-y-2 transition-all duration-500 ease-out flex flex-col justify-between relative overflow-hidden md:col-span-2 lg:col-span-3">
+                    <div class="absolute top-0 left-0 w-full h-1.5 bg-gradient-to-r from-brand-accent to-brand-primary transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left"></div>
+                    <!-- Ambient Glow -->
+                    <div class="absolute -right-20 -bottom-20 w-64 h-64 bg-brand-accent/20 rounded-full filter blur-3xl pointer-events-none"></div>
+
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center relative z-10">
+                        <div class="lg:col-span-8 space-y-4">
+                            <div class="flex items-center gap-3">
+                                <div class="w-14 h-14 bg-white/10 rounded-2xl flex items-center justify-center text-brand-gold flex-shrink-0 shadow-inner">
+                                    <!-- Globe / Export Logistics Icon -->
+                                    <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9.004 9.004 0 008.716-6.747M12 21a9.004 9.004 0 01-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 017.843 4.582M12 3a8.997 8.997 0 00-7.843 4.582m15.686 0A11.953 11.953 0 0112 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0121 12c0 .778-.099 1.533-.284 2.253m0 0A17.919 17.919 0 0112 16.5c-3.162 0-6.133-.815-8.716-2.247m0 0A9.015 9.015 0 013 12c0-.778.099-1.533.284-2.253"/>
+                                    </svg>
+                                </div>
+                                <span class="bg-brand-gold/20 text-brand-gold border border-brand-gold/30 text-[10px] font-bold tracking-wider uppercase px-3 py-1 rounded-full">
+                                    International Distribution
+                                </span>
+                            </div>
+                            <h3 class="font-display font-bold text-2xl text-white group-hover:text-brand-gold transition-colors duration-300">
+                                Export and Overseas Landscaping Works
+                            </h3>
+                            <p class="text-xs sm:text-sm text-gray-300 font-light leading-relaxed max-w-2xl">
+                                Specialized packing and global shipment of specimen root-balled trees and tropical flora by sea and air freight. Delivering turnkey landscaping consultation and contracting across the Middle East, Maldives, and overseas destinations.
+                            </p>
+                        </div>
+                        <div class="lg:col-span-4 flex lg:justify-end">
+                            <a href="export" class="inline-flex items-center gap-2.5 px-7 py-3.5 bg-brand-gold hover:bg-white text-brand-dark font-bold text-xs tracking-widest uppercase rounded-full shadow-lg transition-all duration-300 transform hover:-translate-y-0.5">
+                                <span>Export Details</span>
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg>
+                            </a>
                         </div>
                     </div>
-                    <h3 class="mt-6 font-bold text-xs sm:text-sm tracking-widest uppercase text-brand-dark group-hover:text-brand-accent transition-colors duration-300 font-display">Pebbles & Paving</h3>
-                </a>
+                </div>
 
             </div>
         </div>
@@ -252,79 +492,18 @@ include 'includes/navbar.php';
                         </svg>
                     </div>
                     <div class="space-y-1">
-                        <h3 class="text-2xl font-bold font-display uppercase tracking-widest text-brand-light">YOUR GREENERY PARTNER</h3>
-                        <p class="text-brand-subtle text-sm font-light max-w-xl">As the one stop garden shop we deliver a unique portfolio of widest varieties of plants, trees, turf, garden accessories and garden beautification products in align with client’s needs</p>
+                        <h3 class="text-2xl font-bold font-display uppercase tracking-widest text-brand-light">END-TO-END LANDSCAPE CONSULTATION, DESIGN & CONSTRUCTION</h3>
+                        <p class="text-brand-subtle text-sm font-light max-w-xl">Discover how our professional landscaping services can enhance your home's curb appeal and value.</p>
                     </div>
                 </div>
 
                 <div class="flex-shrink-0 w-full lg:w-auto flex justify-center">
                     <a href="contact" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 border border-brand-gold bg-brand-gold hover:bg-white hover:text-brand-dark hover:border-white text-brand-dark font-bold text-xs tracking-widest uppercase rounded-full shadow-xl transition-all duration-300 transform hover:-translate-y-0.5">
                         <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25"/></svg>
-                        <span>Discover More</span>
+                        <span>Consult With Us</span>
                     </a>
                 </div>
 
-            </div>
-        </div>
-    </section>
-
-    <!-- Section: Top Products -->
-    <section class="py-24 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-                     <div class="mb-16">
-                <h2 class="text-3xl sm:text-4.5xl font-bold text-brand-dark mt-2 font-display uppercase tracking-wider">Top Products</h2>
-                <img src="assets/images/common/separator.png" alt="separator" class="h-auto w-20 mx-auto mt-4 object-contain">
-            </div>
-
-            <!-- Products Grid -->
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-                             <!-- Product Card 1: Fruit Trees -->
-                <a href="products#nursery-plants" class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-2xl hover:-translate-y-1.5 border border-gray-100 transition-all duration-500 block">
-                    <div class="relative h-64 overflow-hidden bg-gray-100">
-                        <img src="assets/images/home/fruit_trees.jpg" alt="Fruit Trees" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-out">
-                    </div>
-                    <div class="p-6 text-left space-y-2">
-                        <span class="text-brand-accent text-[10px] font-bold uppercase tracking-widest block">Home Nursery</span>
-                        <h3 class="font-bold text-base sm:text-lg text-brand-dark font-display group-hover:text-brand-primary transition-colors duration-300">Fruit Trees</h3>
-                        <p class="text-xs sm:text-sm text-gray-500 font-light leading-relaxed">Specially grown disease-resistant sweet fruit varieties ideal for home gardens.</p>
-                    </div>
-                </a>
-
-                <!-- Product Card 2: Bamboo -->
-                <a href="products#nursery-plants" class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-2xl hover:-translate-y-1.5 border border-gray-100 transition-all duration-500 block">
-                    <div class="relative h-64 overflow-hidden bg-gray-100">
-                        <img src="assets/images/home/bamboo.jpg" alt="Bamboo" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-out">
-                    </div>
-                    <div class="p-6 text-left space-y-2">
-                        <span class="text-brand-accent text-[10px] font-bold uppercase tracking-widest block">Screening</span>
-                        <h3 class="font-bold text-base sm:text-lg text-brand-dark font-display group-hover:text-brand-primary transition-colors duration-300">Bamboo</h3>
-                        <p class="text-xs sm:text-sm text-gray-500 font-light leading-relaxed">Lush green privacy hedges and bamboo screens for premium landscaping borders.</p>
-                    </div>
-                </a>
-
-                <!-- Product Card 3: Nursery Plants -->
-                <a href="products#nursery-plants" class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-2xl hover:-translate-y-1.5 border border-gray-100 transition-all duration-500 block">
-                    <div class="relative h-64 overflow-hidden bg-gray-100">
-                        <img src="assets/images/home/nursery_plants.jpg" alt="Nursery Plants" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-out">
-                    </div>
-                    <div class="p-6 text-left space-y-2">
-                        <span class="text-brand-accent text-[10px] font-bold uppercase tracking-widest block">Foliage</span>
-                        <h3 class="font-bold text-base sm:text-lg text-brand-dark font-display group-hover:text-brand-primary transition-colors duration-300">Nursery Plants</h3>
-                        <p class="text-xs sm:text-sm text-gray-500 font-light leading-relaxed">Widest collection of acclimatized ground covers, flowers, and ornamental shrubs.</p>
-                    </div>
-                </a>
-
-                <!-- Product Card 4: Root Balled Trees -->
-                <a href="products#root-balled-trees" class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-2xl hover:-translate-y-1.5 border border-gray-100 transition-all duration-500 block">
-                    <div class="relative h-64 overflow-hidden bg-gray-100">
-                        <img src="assets/images/home/root%20balled%20trees.jpg" alt="Root Balled Trees" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-out">
-                    </div>
-                    <div class="p-6 text-left space-y-2">
-                        <span class="text-brand-accent text-[10px] font-bold uppercase tracking-widest block">Specimen Trees</span>
-                        <h3 class="font-bold text-base sm:text-lg text-brand-dark font-display group-hover:text-brand-primary transition-colors duration-300">Root Balled Trees</h3>
-                        <p class="text-xs sm:text-sm text-gray-500 font-light leading-relaxed">Mature trees ready for instant transplantation with guaranteed survival rates.</p>
-                    </div>
-                </a>
             </div>
         </div>
     </section>
@@ -380,7 +559,7 @@ include 'includes/navbar.php';
             const visible = window.innerWidth >= 768 ? 3 : 1;
             this.currentIndex = (this.currentIndex - 1) < 0 ? (this.projects.length - visible) : this.currentIndex - 1;
         }
-    }" class="py-24 bg-[#f9fbf9] border-t border-gray-100 overflow-hidden relative">
+    }" class="py-24 bg-white border-b border-gray-100 overflow-hidden relative">
         <!-- Background circular blur element -->
         <div class="absolute -left-32 top-1/2 -translate-y-1/2 w-96 h-96 bg-brand-subtle/30 rounded-full filter blur-3xl pointer-events-none"></div>
         <div class="absolute -right-32 top-0 w-96 h-96 bg-brand-light/40 rounded-full filter blur-3xl pointer-events-none"></div>
@@ -392,6 +571,9 @@ include 'includes/navbar.php';
                     <span class="text-xs font-bold tracking-[0.25em] text-brand-accent uppercase block">EXPLORE PROJECTS</span>
                     <h2 class="text-3xl sm:text-4.5xl font-bold text-brand-dark font-display uppercase tracking-wider">OUR RECENT PROJECTS</h2>
                     <img src="assets/images/common/separator.png" alt="separator" class="h-auto w-20 mt-4 mx-auto md:mx-0 object-contain">
+                    <p class="text-gray-500 text-sm sm:text-base leading-relaxed font-light max-w-xl mt-3">
+                        Showcasing iconic resort landscapes, urban spaces, and private residential developments delivered across Sri Lanka.
+                    </p>
                 </div>
                 
                 <!-- Navigation Buttons -->
@@ -470,7 +652,7 @@ include 'includes/navbar.php';
     </section>
 
     <!-- Section: Services Gallery -->
-    <section id="gallery" x-data="{ open: false, activeImage: '' }" class="py-24 bg-gradient-to-b from-[#f9fbf9] to-white border-t border-gray-100 relative overflow-hidden">
+    <section id="gallery" x-data="{ open: false, activeImage: '' }" class="py-24 bg-[#f9fbf9] border-t border-gray-100 relative overflow-hidden">
         <!-- Ambient decorative glow elements -->
         <div class="absolute -right-48 top-1/4 w-96 h-96 bg-brand-subtle/40 rounded-full filter blur-3xl pointer-events-none"></div>
         <div class="absolute -left-48 bottom-1/4 w-96 h-96 bg-brand-light/50 rounded-full filter blur-3xl pointer-events-none"></div>
@@ -481,6 +663,9 @@ include 'includes/navbar.php';
                 <span class="text-xs font-bold tracking-[0.25em] text-brand-accent uppercase block">OUR GALLERY</span>
                 <h2 class="text-3xl sm:text-4.5xl font-bold text-brand-dark mt-2 font-display uppercase tracking-wider">SERVICES GALLERY</h2>
                 <img src="assets/images/common/separator.png" alt="separator" class="h-auto w-20 mx-auto mt-4 object-contain">
+                <p class="text-gray-500 text-sm sm:text-base leading-relaxed font-light max-w-2xl mx-auto mt-4">
+                    A visual curation of our living landscapes, master hardscapes, environmental earthworks, and signature outdoor creations.
+                </p>
             </div>
 
             <!-- Bento Grid 5-item collage (Clean image showcase, no text overlays) -->

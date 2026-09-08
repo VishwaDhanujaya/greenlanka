@@ -1,7 +1,7 @@
 {
   "name": "greenlanka",
   "version": "1.0.0",
-  "description": "Green Lanka - Largest Root Balled Tree Supplier in Sri Lanka",
+  "description": "Green Lanka - End-to-End Landscape Consultation, Design & Construction",
   "main": "index.php",
   "scripts": {
     "dev": "tailwindcss -i ./assets/src/input.css -o ./assets/css/style.css --watch",

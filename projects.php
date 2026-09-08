@@ -1,6 +1,6 @@
 <?php 
-$pageTitle = "Our Recent Projects | Landmark Landscape Architecture";
-$metaDesc = "Explore our landscaping masterpieces across Sri Lanka, featuring resort landscapes, coastal gardens, and urban park developments like Sigiriya Water Garden.";
+$pageTitle = "Landmark Projects | Turnkey Landscape Contractor & Design";
+$metaDesc = "Explore our turnkey landscape contracting and design development projects across Sri Lanka, featuring luxury resort landscapes, coastal gardens, and urban developments.";
 $subheroTitle = "Our Projects";
 $subheroBreadcrumb = "Projects";
 include 'includes/head.php'; 
@@ -23,20 +23,20 @@ include 'includes/subhero.php';
 
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10 space-y-4">
             <div>
-                <span class="text-xs font-bold tracking-[0.25em] text-brand-accent uppercase block">OUR WORK</span>
+                <span class="text-xs font-bold tracking-[0.25em] text-brand-accent uppercase block">PROVEN EXECUTION</span>
                 <h2 class="text-3xl sm:text-4.5xl font-bold text-brand-dark mt-2 font-display uppercase tracking-wider">
                     OUR RECENT PROJECTS
                 </h2>
                 <img src="assets/images/common/separator.png" alt="separator" class="h-auto w-20 mx-auto mt-4 object-contain">
             </div>
             <p class="text-gray-500 text-sm sm:text-base leading-relaxed font-light max-w-2xl mx-auto">
-                Discover our landscape architecture masterpieces and mature big-tree transplanting landmarks completed for premium resorts, commercial parks, and residential spaces across Sri Lanka.
+                Discover our turnkey landscape contracting landmarks, design development master plans, and mature big-tree transplanting achievements completed for luxury resorts, commercial parks, and institutions across Sri Lanka.
             </p>
         </div>
     </section>
 
     <!-- Projects Grid Section -->
-    <section class="py-16" x-data="{ open: false, activeImage: '' }">
+    <section class="py-24 bg-[#f9fbf9] border-t border-b border-gray-100" x-data="{ open: false, activeImage: '' }">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
                 

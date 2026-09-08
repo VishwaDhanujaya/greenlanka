@@ -1,6 +1,6 @@
 <?php 
-$pageTitle = "Professional Garden Maintenance & Horticultural Care";
-$metaDesc = "Protect your outdoor spaces with Green Lanka's expert garden maintenance. We offer lawn mowing, trimming, soil fertilization, and irrigation monitoring.";
+$pageTitle = "Landscape Maintenance & Contracting Care | Green Lanka";
+$metaDesc = "Protect and sustain your outdoor investments with Green Lanka's expert landscape maintenance and contracting services. Turf care, pruning, fertilization, and irrigation.";
 $subheroTitle = "Garden Maintenance";
 $subheroBreadcrumb = "Garden Maintenance";
 include 'includes/head.php'; 
@@ -37,7 +37,7 @@ include 'includes/subhero.php';
                 <!-- Right Text Block -->
                 <div class="lg:col-span-6 text-left space-y-6">
                     <div class="space-y-2">
-                        <span class="text-xs font-bold tracking-[0.25em] text-brand-accent uppercase block">Reliable Care</span>
+                        <span class="text-xs font-bold tracking-[0.25em] text-brand-accent uppercase block">LANDSCAPE CONTRACTOR CARE</span>
                         <h2 class="text-3.5xl sm:text-4xl font-bold text-brand-dark font-display uppercase tracking-wider">
                             GARDEN MAINTENANCE
                         </h2>
@@ -45,13 +45,13 @@ include 'includes/subhero.php';
                     </div>
                     
                     <p class="text-gray-600 text-sm sm:text-base leading-relaxed font-light">
-                        All your hard work would go to waste if you had not devised a reliable system to maintain the beautiful outdoor space created for you. With GREENLANKA you are sure to enjoy the landscape of your dreams for many years to come.
+                        All visionary design requires systematic, professional upkeep. As your full-service Landscape Contractor, GREENLANKA provides ongoing horticultural care, nutrient management, and precision manicuring so you enjoy the landscape of your dreams for years to come.
                     </p>
                     
                     <div class="pt-4 border-t border-gray-100 flex items-center gap-4 text-xs font-semibold text-brand-accent tracking-widest uppercase">
                         <span>Lush Greenery</span>
                         <span class="w-1.5 h-1.5 rounded-full bg-brand-gold"></span>
-                        <span>Expert Staff</span>
+                        <span>Expert Horticulturists</span>
                     </div>
                 </div>
 

@@ -57,3 +57,21 @@
   -webkit-text-stroke: 1px rgba(44, 94, 59, 0.3);
   color: transparent;
 }
+
+/* Fullscreen Hero Section */
+:root {
+  --header-total-height: 125px;
+}
+@media (min-width: 768px) {
+  :root {
+    --header-total-height: 140px;
+  }
+}
+
+.hero-fullscreen {
+  height: calc(100vh - var(--header-total-height, 125px));
+  height: calc(100svh - var(--header-total-height, 125px));
+  height: calc(100dvh - var(--header-total-height, 125px));
+  min-height: 480px;
+}
+
