@@ -1,6 +1,7 @@
 <?php 
-$pageTitle = "Landscape Maintenance & Contracting Care | Green Lanka";
-$metaDesc = "Protect and sustain your outdoor investments with Green Lanka's expert landscape maintenance and contracting services. Turf care, pruning, fertilization, and irrigation.";
+$pageTitle = "Landscape Maintenance & Grounds Management | Green Lanka";
+$metaDesc = "Protect and sustain your landscape investments with Green Lanka's expert commercial and residential maintenance services. Turf care, tree pruning, irrigation, and plant vitality.";
+$metaKeywords = "landscape maintenance sri lanka, garden maintenance colombo, turf management, tree surgery, irrigation maintenance, commercial grounds keeping";
 $subheroTitle = "Garden Maintenance";
 $subheroBreadcrumb = "Garden Maintenance";
 include 'includes/head.php'; 

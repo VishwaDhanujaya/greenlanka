@@ -6,19 +6,95 @@
     <title><?php echo isset($pageTitle) ? $pageTitle . " | Green Lanka" : "Green Lanka - Landscape Consultant, Design Developer & Contractor"; ?></title>
     <meta name="description" content="<?php echo isset($metaDesc) ? $metaDesc : "Green Lanka Agri & Horticulture is Sri Lanka's leading Landscape Consultant, Design Developer, and Landscape Contractor delivering turnkey excellence."; ?>">
     
+    <!-- Primary SEO Meta Tags -->
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="author" content="Green Lanka Group">
+    <meta name="keywords" content="<?php echo isset($metaKeywords) ? $metaKeywords : 'landscape consultant sri lanka, landscape contractor sri lanka, turnkey landscaping, landscape architecture, garden design colombo, plant export sri lanka, root balled trees, green lanka agri, greenlanka overseas landscaping, commercial landscaping'; ?>">
+    <meta name="geo.region" content="LK">
+    <meta name="geo.placename" content="Kelaniya, Sri Lanka">
+
     <!-- Canonical & Social Metadata -->
-    <link rel="canonical" href="https://www.greenlankagroup.com/<?php echo (basename($_SERVER['PHP_SELF'], '.php') == 'index') ? '' : basename($_SERVER['PHP_SELF'], '.php'); ?>">
+    <?php 
+        $currentSlug = basename($_SERVER['PHP_SELF'], '.php');
+        $canonicalUrl = 'https://www.greenlankagroup.com/' . ($currentSlug === 'index' ? '' : $currentSlug);
+    ?>
+    <link rel="canonical" href="<?php echo $canonicalUrl; ?>">
     <meta property="og:locale" content="en_US">
     <meta property="og:type" content="website">
     <meta property="og:title" content="<?php echo isset($pageTitle) ? $pageTitle . " | Green Lanka" : "Green Lanka - Landscape Consultant, Design Developer & Contractor"; ?>">
     <meta property="og:description" content="<?php echo isset($metaDesc) ? $metaDesc : "Green Lanka Agri & Horticulture is Sri Lanka's leading Landscape Consultant, Design Developer, and Landscape Contractor."; ?>">
-    <meta property="og:url" content="https://www.greenlankagroup.com/<?php echo (basename($_SERVER['PHP_SELF'], '.php') == 'index') ? '' : basename($_SERVER['PHP_SELF'], '.php'); ?>">
-    <meta property="og:site_name" content="Green Lanka">
+    <meta property="og:url" content="<?php echo $canonicalUrl; ?>">
+    <meta property="og:site_name" content="Green Lanka Group">
     <meta property="og:image" content="https://www.greenlankagroup.com/assets/images/common/logo.png">
+    <meta property="og:image:alt" content="Green Lanka Group Corporate Logo">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="<?php echo isset($pageTitle) ? $pageTitle . " | Green Lanka" : "Green Lanka - Landscape Consultant, Design Developer & Contractor"; ?>">
     <meta name="twitter:description" content="<?php echo isset($metaDesc) ? $metaDesc : "Green Lanka Agri & Horticulture is Sri Lanka's leading Landscape Consultant, Design Developer, and Landscape Contractor."; ?>">
     <meta name="twitter:image" content="https://www.greenlankagroup.com/assets/images/common/logo.png">
+    
+    <!-- Schema.org JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": ["Organization", "LandscapeService", "HomeAndConstructionBusiness"],
+          "@id": "https://www.greenlankagroup.com/#organization",
+          "name": "Green Lanka Group",
+          "alternateName": [
+            "Greenlanka Agri & Horticulture (Pvt) Ltd",
+            "Greenlanka Overseas Landscaping (Pvt) Ltd",
+            "Green Lanka"
+          ],
+          "url": "https://www.greenlankagroup.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://www.greenlankagroup.com/#logo",
+            "url": "https://www.greenlankagroup.com/assets/images/common/logo.png",
+            "caption": "Green Lanka Group Logo"
+          },
+          "image": "https://www.greenlankagroup.com/assets/images/common/logo.png",
+          "description": "Sri Lanka's leading Landscape Consultant, Design Developer, and Landscape Contractor delivering turnkey excellence locally and internationally.",
+          "telephone": ["+94-113-458585", "+94-744-106835"],
+          "email": "info@greenlankagroup.com",
+          "address": [
+            {
+              "@type": "PostalAddress",
+              "name": "Registered Office",
+              "streetAddress": "310, Waragoda Road",
+              "addressLocality": "Kelaniya",
+              "postalCode": "11600",
+              "addressCountry": "LK"
+            },
+            {
+              "@type": "PostalAddress",
+              "name": "Operations Centre",
+              "streetAddress": "1A, Lakmal Pedesa",
+              "addressLocality": "Pasyala",
+              "addressCountry": "LK"
+            }
+          ],
+          "sameAs": [
+            "https://www.facebook.com/share/19cEo6xVHg/",
+            "https://www.linkedin.com/in/greenlanka-agri-368a37339/"
+          ],
+          "areaServed": [
+            { "@type": "Country", "name": "Sri Lanka" },
+            { "@type": "Country", "name": "Maldives" },
+            { "@type": "AdministrativeArea", "name": "Middle East" }
+          ],
+          "priceRange": "$$$$"
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://www.greenlankagroup.com/#website",
+          "url": "https://www.greenlankagroup.com/",
+          "name": "Green Lanka Group",
+          "publisher": { "@id": "https://www.greenlankagroup.com/#organization" }
+        }
+      ]
+    }
+    </script>
     
     <!-- AlpineJS for micro-interactions (collapsible menus, sliders, modals) -->
     <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>

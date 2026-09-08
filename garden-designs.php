@@ -1,6 +1,7 @@
 <?php 
-$pageTitle = "Landscape Design & Development Portfolio | Green Lanka";
-$metaDesc = "Explore curated luxury landscape designs developed by Green Lanka. As premier Landscape Consultants and Design Developers, we create harmonious outdoor spaces.";
+$pageTitle = "Garden Designs & Turnkey Landscape Architecture | Green Lanka";
+$metaDesc = "Explore bespoke garden designs and master planning by Green Lanka. We craft sustainable, luxurious outdoor spaces with water features, hardscapes, and native plant palettes.";
+$metaKeywords = "garden designs sri lanka, landscape architecture colombo, modern landscape design, residential garden design, commercial landscape master plan";
 $subheroTitle = "Garden Designs";
 $subheroBreadcrumb = "Garden Designs";
 include 'includes/head.php'; 

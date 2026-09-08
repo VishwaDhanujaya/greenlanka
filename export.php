@@ -1,6 +1,7 @@
 <?php 
-$pageTitle = "Plants Exporting & Global Logistics";
-$metaDesc = "Green Lanka specializes in packing and shipping high-quality live plants, sod, and root-balled trees worldwide by sea and air. Learn about our export compliance.";
+$pageTitle = "Live Plants Exporting & Overseas Landscaping | Green Lanka";
+$metaDesc = "Green Lanka specializes in global plant exporting, root-balled specimen trees, and overseas landscaping projects in the Middle East, Maldives, and worldwide.";
+$metaKeywords = "plant export sri lanka, live plants exporter, root balled trees export, overseas landscaping, tropical plants supplier middle east";
 $subheroTitle = "Export";
 $subheroBreadcrumb = "Export";
 include 'includes/head.php'; 

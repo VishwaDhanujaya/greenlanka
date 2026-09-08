@@ -1,6 +1,7 @@
 <?php 
-$pageTitle = "Contact Us | Landscape Consultant, Design Developer & Contractor";
-$metaDesc = "Contact Greenlanka Agri & Horticulture (Pvt) Ltd today. Connect with our landscape consultants, design developers, and landscape contractors for total solutions.";
+$pageTitle = "Contact Us | Landscape Consultation & Inquiries | Green Lanka";
+$metaDesc = "Get in touch with Green Lanka Group for end-to-end landscape consultation, design development, and turnkey contracting. Inquire today for your next outdoor project.";
+$metaKeywords = "contact green lanka, landscape consultant inquiry, hire landscape contractor sri lanka, green lanka kelaniya pasyala";
 $subheroTitle = "Contact Us";
 $subheroBreadcrumb = "Contact Us";
 include 'includes/head.php'; 

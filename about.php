@@ -1,6 +1,7 @@
 <?php 
 $pageTitle = "About Us | Landscape Consultant, Design Developer & Contractor";
-$metaDesc = "Discover Green Lanka Agri & Horticulture, Sri Lanka's leading Landscape Consultant, Design Developer, and Landscape Contractor delivering turnkey excellence.";
+$metaDesc = "Discover Green Lanka Group, Sri Lanka's premier authority in turnkey landscape architecture, consultation, specimen trees, and overseas landscaping across South Asia and the Middle East.";
+$metaKeywords = "about green lanka, landscape architects sri lanka, landscape contractor colombo, green lanka agri, greenlanka overseas landscaping, landscape engineering";
 $subheroTitle = "About Us";
 $subheroBreadcrumb = "About Us";
 include 'includes/head.php'; 

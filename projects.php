@@ -1,6 +1,7 @@
 <?php 
-$pageTitle = "Landmark Projects | Turnkey Landscape Contractor & Design";
-$metaDesc = "Explore our turnkey landscape contracting and design development projects across Sri Lanka, featuring luxury resort landscapes, coastal gardens, and urban developments.";
+$pageTitle = "Landmark Projects Portfolio | Landscape Contractor Sri Lanka";
+$metaDesc = "View our portfolio of landmark turnkey landscape contracting and design projects across Sri Lanka, including luxury hotel resorts, corporate headquarters, and high-end residences.";
+$metaKeywords = "landscape projects sri lanka, turnkey landscaping portfolio, resort landscaping colombo, commercial landscape contractor";
 $subheroTitle = "Our Projects";
 $subheroBreadcrumb = "Projects";
 include 'includes/head.php'; 
