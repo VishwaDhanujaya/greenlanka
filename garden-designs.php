@@ -11,7 +11,7 @@ include 'includes/subhero.php';
 ?>
 
 <!-- Main Content Area -->
-<main class="flex-grow overflow-hidden bg-[#f5f2e9]/30">
+<main class="flex-grow overflow-hidden bg-brand-cream/30">
 
     <!-- Intro Header Section -->
     <section class="py-24 bg-white relative overflow-hidden">
@@ -38,7 +38,7 @@ include 'includes/subhero.php';
     </section>
 
     <!-- Garden Designs Grid Section -->
-    <section class="py-24 bg-[#f9fbf9] border-t border-gray-100 relative overflow-hidden">
+    <section class="py-24 bg-brand-surface border-t border-gray-100 relative overflow-hidden">
         <!-- Ambient decorative blur glow elements -->
         <div class="absolute -right-64 top-1/4 w-128 h-128 bg-brand-subtle/30 rounded-full filter blur-3xl pointer-events-none"></div>
         <div class="absolute -left-64 bottom-1/4 w-128 h-128 bg-brand-light/40 rounded-full filter blur-3xl pointer-events-none"></div>

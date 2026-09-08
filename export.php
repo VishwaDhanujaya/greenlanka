@@ -11,7 +11,7 @@ include 'includes/subhero.php';
 ?>
 
 <!-- Main Content Area -->
-<main class="flex-grow overflow-hidden bg-[#f5f2e9]/30">
+<main class="flex-grow overflow-hidden bg-brand-cream/30">
 
     <!-- Section: Plants Exporting Details -->
     <section class="py-24 bg-white relative overflow-hidden">
@@ -50,7 +50,7 @@ include 'includes/subhero.php';
     </section>
 
     <!-- Section: Global Map and Export Destinations -->
-    <section class="py-24 bg-[#f9fbf9] border-t border-b border-gray-100">
+    <section class="py-24 bg-brand-surface border-t border-b border-gray-100">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             
             <div class="mb-16">

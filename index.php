@@ -237,7 +237,7 @@ include 'includes/navbar.php';
     </section>
 
     <!-- Section: Core Services & Specialties -->
-    <section id="services" class="py-24 bg-[#f9fbf9] border-t border-b border-gray-100 relative overflow-hidden">
+    <section id="services" class="py-24 bg-brand-surface border-t border-b border-gray-100 relative overflow-hidden">
         <!-- Ambient decorative blur background -->
         <div class="absolute -right-64 top-1/4 w-128 h-128 bg-brand-subtle/30 rounded-full filter blur-3xl pointer-events-none"></div>
         <div class="absolute -left-64 bottom-1/4 w-128 h-128 bg-brand-light/40 rounded-full filter blur-3xl pointer-events-none"></div>
@@ -653,7 +653,7 @@ include 'includes/navbar.php';
     </section>
 
     <!-- Section: Services Gallery -->
-    <section id="gallery" x-data="{ open: false, activeImage: '' }" class="py-24 bg-[#f9fbf9] border-t border-gray-100 relative overflow-hidden">
+    <section id="gallery" x-data="{ open: false, activeImage: '' }" class="py-24 bg-brand-surface border-t border-gray-100 relative overflow-hidden">
         <!-- Ambient decorative glow elements -->
         <div class="absolute -right-48 top-1/4 w-96 h-96 bg-brand-subtle/40 rounded-full filter blur-3xl pointer-events-none"></div>
         <div class="absolute -left-48 bottom-1/4 w-96 h-96 bg-brand-light/50 rounded-full filter blur-3xl pointer-events-none"></div>

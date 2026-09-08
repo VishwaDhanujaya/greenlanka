@@ -30,7 +30,7 @@
 
             <!-- Col 2: Navigation Links (2 cols) -->
             <div class="lg:col-span-2 space-y-4 text-left">
-                <h4 class="text-white font-display font-bold text-xs uppercase tracking-widest text-brand-gold">Navigation</h4>
+                <h4 class="font-display font-bold text-xs uppercase tracking-widest text-brand-gold">Navigation</h4>
                 <ul class="space-y-2.5 text-xs text-gray-400 font-light">
                     <li><a href="./" class="hover:text-brand-gold transition-colors">Home</a></li>
                     <li><a href="about" class="hover:text-brand-gold transition-colors">About Us</a></li>
@@ -44,11 +44,11 @@
 
             <!-- Col 3: Address & Locations (3 cols) -->
             <div class="lg:col-span-3 space-y-4 text-left">
-                <h4 class="text-white font-display font-bold text-xs uppercase tracking-widest text-brand-gold">Our Locations</h4>
+                <h4 class="font-display font-bold text-xs uppercase tracking-widest text-brand-gold">Our Locations</h4>
                 <div class="space-y-4 text-xs font-light">
                     <!-- Registered Office -->
                     <div class="space-y-1">
-                        <span class="text-brand-light font-semibold block text-[11px] uppercase tracking-wider text-brand-accent">Registered Office:</span>
+                        <span class="font-semibold block text-[11px] uppercase tracking-wider text-brand-accent">Registered Office:</span>
                         <p class="text-gray-400 leading-relaxed">
                             310, Cityedge Residencies,<br>
                             Waragoda Road, Kelaniya, 11600,<br>
@@ -57,7 +57,7 @@
                     </div>
                     <!-- Operations Centre -->
                     <div class="space-y-1 pt-3 border-t border-white/5">
-                        <span class="text-brand-light font-semibold block text-[11px] uppercase tracking-wider text-brand-accent">Operations Centre:</span>
+                        <span class="font-semibold block text-[11px] uppercase tracking-wider text-brand-accent">Operations Centre:</span>
                         <p class="text-gray-400 leading-relaxed">
                             1A, Lakmal Pedesa,<br>
                             Pasyala
@@ -68,7 +68,7 @@
 
             <!-- Col 4: Contact Info (3 cols) -->
             <div class="lg:col-span-3 space-y-4 text-left">
-                <h4 class="text-white font-display font-bold text-xs uppercase tracking-widest text-brand-gold">Contact Info</h4>
+                <h4 class="font-display font-bold text-xs uppercase tracking-widest text-brand-gold">Contact Info</h4>
                 <div class="space-y-3.5 text-xs font-light text-gray-400">
                     <div class="flex items-start gap-2.5">
                         <svg class="w-4 h-4 text-brand-accent flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.84c0-2.29 1.83-4.12 4.12-4.12h.75c.38 0 .73.18.96.48l1.71 2.29c.27.35.27.84-.01 1.19l-1.25 1.56a12.01 12.01 0 005.47 5.47l1.56-1.25c.35-.28.84-.28 1.19-.01l2.29 1.71c.3.23.48.58.48.96v.75c0 2.29-1.83 4.12-4.12 4.12-8.31 0-15-6.69-15-15z"/></svg>

@@ -15,7 +15,7 @@ $isContact = ($currentNavPage === 'contact');
      @keydown.window="handleGlobalKey($event)"
      class="sticky top-0 z-50 transition-all duration-300">
     <!-- Sticky Nav Wrapper -->
-    <nav :class="scrolled ? 'bg-[#f5f2e9]/95 backdrop-blur-md shadow-md py-1' : 'bg-[#f5f2e9] py-1.5 sm:py-2'" 
+    <nav :class="scrolled ? 'bg-brand-cream/95 backdrop-blur-md shadow-md py-1' : 'bg-brand-cream py-1.5 sm:py-2'" 
          class="transition-all duration-300 relative border-b border-gray-200/20">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div :class="scrolled ? 'h-14 md:h-16' : 'h-16 md:h-20'" class="flex items-center justify-between transition-all duration-300">
@@ -85,8 +85,8 @@ $isContact = ($currentNavPage === 'contact');
                              class="absolute left-1/2 -translate-x-1/2 mt-1 w-60 rounded-xl shadow-xl bg-white/95 backdrop-blur-md ring-1 ring-brand-primary/5 border border-brand-primary/10 overflow-hidden divide-y divide-gray-100/50 focus:outline-none z-50" 
                              style="display: none;">
                             <div class="py-1.5">
-                                <a href="garden-designs" class="block px-5 py-2.5 text-xs <?= $isGardenDesigns ? 'font-bold bg-brand-subtle text-brand-primary border-l-2 border-brand-accent' : 'font-medium text-gray-700 hover:bg-brand-light hover:text-brand-primary' ?> transition-colors duration-200">GARDEN DESIGNS</a>
-                                <a href="maintenance" class="block px-5 py-2.5 text-xs <?= $isMaintenance ? 'font-bold bg-brand-subtle text-brand-primary border-l-2 border-brand-accent' : 'font-medium text-gray-700 hover:bg-brand-light hover:text-brand-primary' ?> transition-colors duration-200">MAINTENANCE</a>
+                                <a href="garden-designs" <?php echo $isGardenDesigns ? 'class="block px-5 py-2.5 text-xs font-bold bg-brand-subtle text-brand-primary border-l-2 border-brand-accent transition-colors duration-200"' : 'class="block px-5 py-2.5 text-xs font-medium text-gray-700 hover:bg-brand-light hover:text-brand-primary transition-colors duration-200"'; ?>>GARDEN DESIGNS</a>
+                                <a href="maintenance" <?php echo $isMaintenance ? 'class="block px-5 py-2.5 text-xs font-bold bg-brand-subtle text-brand-primary border-l-2 border-brand-accent transition-colors duration-200"' : 'class="block px-5 py-2.5 text-xs font-medium text-gray-700 hover:bg-brand-light hover:text-brand-primary transition-colors duration-200"'; ?>>MAINTENANCE</a>
                                 <a href="./#services" class="block px-5 py-2.5 text-xs font-medium text-gray-700 hover:bg-brand-light hover:text-brand-primary transition-colors duration-200">CORE SERVICES</a>
                             </div>
                         </div>
@@ -147,7 +147,7 @@ $isContact = ($currentNavPage === 'contact');
              x-transition:leave="transition ease-in duration-200" 
              x-transition:leave-start="opacity-100 translate-y-0" 
              x-transition:leave-end="opacity-0 -translate-y-4"
-             class="md:hidden bg-[#f5f2e9] border-t border-gray-200/50 shadow-inner overflow-hidden absolute left-0 right-0 z-40" 
+             class="md:hidden bg-brand-cream border-t border-gray-200/50 shadow-inner overflow-hidden absolute left-0 right-0 z-40" 
              style="display: none;">
             
             <!-- Mobile Quick Search Trigger -->
@@ -162,11 +162,11 @@ $isContact = ($currentNavPage === 'contact');
             </div>
 
             <div class="px-4 pt-1 pb-5 space-y-1.5 text-center">
-                <a href="./" class="block px-4 py-2.5 rounded-lg text-sm font-semibold <?= $isHome ? 'bg-brand-primary text-white font-bold shadow-sm' : 'text-gray-800 hover:bg-brand-primary hover:text-white' ?> transition-all duration-200">Home</a>
+                <a href="./" <?php echo $isHome ? 'class="block px-4 py-2.5 rounded-lg text-sm bg-brand-primary text-white font-bold shadow-sm transition-all duration-200"' : 'class="block px-4 py-2.5 rounded-lg text-sm text-gray-800 font-semibold hover:bg-brand-primary hover:text-white transition-all duration-200"'; ?>>Home</a>
                 
                 <!-- About mobile dropdown -->
                 <div x-data="{ subOpen: <?= $isAbout ? 'true' : 'false' ?> }">
-                    <button @click="subOpen = !subOpen" class="w-full flex items-center justify-center gap-1 px-4 py-2.5 rounded-lg text-sm font-semibold <?= $isAbout ? 'bg-brand-primary/10 text-brand-primary font-bold' : 'text-gray-800 hover:bg-brand-primary hover:text-white' ?> transition-all duration-200">
+                    <button @click="subOpen = !subOpen" <?php echo $isAbout ? 'class="w-full flex items-center justify-center gap-1 px-4 py-2.5 rounded-lg text-sm bg-brand-primary/10 text-brand-primary font-bold transition-all duration-200"' : 'class="w-full flex items-center justify-center gap-1 px-4 py-2.5 rounded-lg text-sm text-gray-800 font-semibold hover:bg-brand-primary hover:text-white transition-all duration-200"'; ?>>
                         <span>About Us</span>
                         <svg class="w-4 h-4 transition-transform duration-200" :class="subOpen ? 'rotate-180 text-brand-accent' : 'text-gray-500'" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg>
                     </button>
@@ -183,7 +183,7 @@ $isContact = ($currentNavPage === 'contact');
 
                 <!-- Landscaping mobile dropdown -->
                 <div x-data="{ subOpen: <?= $isLandscaping ? 'true' : 'false' ?> }">
-                    <button @click="subOpen = !subOpen" class="w-full flex items-center justify-center gap-1 px-4 py-2.5 rounded-lg text-sm font-semibold <?= $isLandscaping ? 'bg-brand-primary/10 text-brand-primary font-bold' : 'text-gray-800 hover:bg-brand-primary hover:text-white' ?> transition-all duration-200">
+                    <button @click="subOpen = !subOpen" <?php echo $isLandscaping ? 'class="w-full flex items-center justify-center gap-1 px-4 py-2.5 rounded-lg text-sm bg-brand-primary/10 text-brand-primary font-bold transition-all duration-200"' : 'class="w-full flex items-center justify-center gap-1 px-4 py-2.5 rounded-lg text-sm text-gray-800 font-semibold hover:bg-brand-primary hover:text-white transition-all duration-200"'; ?>>
                         <span>Landscaping</span>
                         <svg class="w-4 h-4 transition-transform duration-200" :class="subOpen ? 'rotate-180 text-brand-accent' : 'text-gray-500'" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg>
                     </button>
@@ -192,21 +192,21 @@ $isContact = ($currentNavPage === 'contact');
                          x-transition:enter-start="opacity-0 -translate-y-1"
                          x-transition:enter-end="opacity-100 translate-y-0"
                          class="bg-black/5 py-1.5 rounded-lg my-1.5 space-y-1" <?= $isLandscaping ? '' : 'style="display: none;"' ?>>
-                        <a href="garden-designs" class="block px-4 py-2 text-xs font-semibold <?= $isGardenDesigns ? 'text-brand-primary font-bold bg-white/80 rounded' : 'text-gray-600 hover:text-brand-primary' ?> transition-colors">GARDEN DESIGNS</a>
-                        <a href="maintenance" class="block px-4 py-2 text-xs font-semibold <?= $isMaintenance ? 'text-brand-primary font-bold bg-white/80 rounded' : 'text-gray-600 hover:text-brand-primary' ?> transition-colors">MAINTENANCE</a>
+                        <a href="garden-designs" <?php echo $isGardenDesigns ? 'class="block px-4 py-2 text-xs text-brand-primary font-bold bg-white/80 rounded transition-colors"' : 'class="block px-4 py-2 text-xs text-gray-600 font-semibold hover:text-brand-primary transition-colors"'; ?>>GARDEN DESIGNS</a>
+                        <a href="maintenance" <?php echo $isMaintenance ? 'class="block px-4 py-2 text-xs text-brand-primary font-bold bg-white/80 rounded transition-colors"' : 'class="block px-4 py-2 text-xs text-gray-600 font-semibold hover:text-brand-primary transition-colors"'; ?>>MAINTENANCE</a>
                         <a href="./#services" class="block px-4 py-2 text-xs font-semibold text-gray-600 hover:text-brand-primary transition-colors">CORE SERVICES</a>
                     </div>
                 </div>
 
-                <a href="projects" class="block px-4 py-2.5 rounded-lg text-sm font-semibold <?= $isProjects ? 'bg-brand-primary text-white font-bold shadow-sm' : 'text-gray-800 hover:bg-brand-primary hover:text-white' ?> transition-all duration-200">Projects</a>
-                <a href="export" class="block px-4 py-2.5 rounded-lg text-sm font-semibold <?= $isExport ? 'bg-brand-primary text-white font-bold shadow-sm' : 'text-gray-800 hover:bg-brand-primary hover:text-white' ?> transition-all duration-200">Export</a>
-                <a href="contact" class="block px-4 py-2.5 rounded-lg text-sm font-semibold <?= $isContact ? 'bg-brand-primary text-white font-bold shadow-sm' : 'text-gray-800 hover:bg-brand-primary hover:text-white' ?> transition-all duration-200">Contact Us</a>
+                <a href="projects" <?php echo $isProjects ? 'class="block px-4 py-2.5 rounded-lg text-sm bg-brand-primary text-white font-bold shadow-sm transition-all duration-200"' : 'class="block px-4 py-2.5 rounded-lg text-sm text-gray-800 font-semibold hover:bg-brand-primary hover:text-white transition-all duration-200"'; ?>>Projects</a>
+                <a href="export" <?php echo $isExport ? 'class="block px-4 py-2.5 rounded-lg text-sm bg-brand-primary text-white font-bold shadow-sm transition-all duration-200"' : 'class="block px-4 py-2.5 rounded-lg text-sm text-gray-800 font-semibold hover:bg-brand-primary hover:text-white transition-all duration-200"'; ?>>Export</a>
+                <a href="contact" <?php echo $isContact ? 'class="block px-4 py-2.5 rounded-lg text-sm bg-brand-primary text-white font-bold shadow-sm transition-all duration-200"' : 'class="block px-4 py-2.5 rounded-lg text-sm text-gray-800 font-semibold hover:bg-brand-primary hover:text-white transition-all duration-200"'; ?>>Contact Us</a>
             </div>
         </div>
 
         <!-- Organic paint-stroke bottom edge -->
         <div class="absolute left-0 right-0 -bottom-[12px] h-[14px] overflow-hidden pointer-events-none z-10">
-            <svg class="w-full h-full fill-[#f5f2e9]" viewBox="0 0 1440 28" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+            <svg class="w-full h-full fill-brand-cream" viewBox="0 0 1440 28" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
                 <path d="M0,0 C240,15.3 480,24.6 720,24.6 C960,24.6 1200,15.3 1440,0 L1440,28 L0,28 Z" opacity="0.6"/>
                 <path d="M0,0 C180,9.3 360,18.6 720,18.6 C1080,18.6 1260,9.3 1440,0 L1440,20 L0,20 Z" opacity="0.8"/>
                 <path d="M0,0 C300,12 600,20 720,20 C840,20 1140,12 1440,0 L1440,14 L0,14 Z"/>
@@ -289,7 +289,7 @@ $isContact = ($currentNavPage === 'contact');
                         <div class="flex flex-wrap gap-2">
                             <template x-for="tag in popularTags" :key="tag">
                                 <button @click="searchQuery = tag; document.getElementById('global-search-input').focus()"
-                                        class="px-3 py-1.5 rounded-xl bg-[#f5f2e9] hover:bg-brand-primary hover:text-white text-brand-dark text-xs font-medium transition-all duration-200 shadow-sm flex items-center gap-1.5 group">
+                                        class="px-3 py-1.5 rounded-xl bg-brand-cream hover:bg-brand-primary hover:text-white text-brand-dark text-xs font-medium transition-all duration-200 shadow-sm flex items-center gap-1.5 group">
                                     <svg class="w-3 h-3 text-brand-accent group-hover:text-brand-gold transition-colors" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
                                     <span x-text="tag"></span>
                                 </button>

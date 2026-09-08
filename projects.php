@@ -11,7 +11,7 @@ include 'includes/subhero.php';
 ?>
 
 <!-- Main Content Area -->
-<main class="flex-grow overflow-hidden bg-[#f5f2e9]/30">
+<main class="flex-grow overflow-hidden bg-brand-cream/30">
 
     <!-- Intro Header Section -->
     <section class="py-24 bg-white relative overflow-hidden">
@@ -37,7 +37,7 @@ include 'includes/subhero.php';
     </section>
 
     <!-- Projects Grid Section -->
-    <section class="py-24 bg-[#f9fbf9] border-t border-b border-gray-100" x-data="{ open: false, activeImage: '' }">
+    <section class="py-24 bg-brand-surface border-t border-b border-gray-100" x-data="{ open: false, activeImage: '' }">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
                 

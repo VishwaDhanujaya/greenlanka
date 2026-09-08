@@ -114,10 +114,12 @@
                         brand: {
                             light: '#f4f9f4',
                             subtle: '#e7f1e7',
-                            accent: '#4e9f3d',      // bright green accent
-                            primary: '#2c5e3b',     // main brand dark green
-                            dark: '#142d1d',        // deep forest color
-                            gold: '#e2b13c',        // yellow-gold accent for icons/dividers
+                            surface: '#eaefe8',    // Unified alternating section separating background (darker tone)
+                            cream: '#f5f2e9',      // Header & warm page backdrop
+                            accent: '#4e9f3d',     // bright green accent
+                            primary: '#2c5e3b',    // main brand dark green
+                            dark: '#142d1d',       // deep forest color
+                            gold: '#e2b13c',       // yellow-gold accent for icons/dividers
                         }
                     },
                     fontFamily: {
@@ -144,27 +146,68 @@
         }
     </script>
 
-    <!-- Custom CSS Components & Global Styles -->
-    <style type="text/tailwindcss">
-        @layer base {
-            html {
-                scroll-behavior: smooth;
-            }
-            body {
-                @apply font-sans bg-[#fbfdfb] text-gray-800 antialiased selection:bg-brand-primary/20 selection:text-brand-dark;
-            }
-            h1, h2, h3, h4, h5, h6 {
-                @apply font-display tracking-wide text-brand-dark;
-            }
+    <!-- Compiled Tailwind CSS & Custom Stylesheet -->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <!-- Global Custom Styles & Overrides -->
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: "Plus Jakarta Sans", sans-serif;
+            background-color: #fbfdfb;
+            color: #1f2937;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        ::selection {
+            background-color: rgba(44, 94, 59, 0.2);
+            color: #142d1d;
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-family: "Cinzel", serif;
+            letter-spacing: 0.025em;
+            color: #142d1d;
         }
 
-        @layer components {
-            .btn-primary {
-                @apply inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-md text-white bg-brand-primary hover:bg-brand-dark focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-brand-primary transition-all duration-300 transform hover:-translate-y-0.5 shadow-md hover:shadow-lg;
-            }
-            .btn-accent {
-                @apply inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-md text-white bg-brand-accent hover:bg-brand-primary focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-brand-accent transition-all duration-300 transform hover:-translate-y-0.5 shadow-md hover:shadow-lg;
-            }
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0.75rem 1.5rem;
+            border: 1px solid transparent;
+            font-size: 1rem;
+            font-weight: 500;
+            border-radius: 0.375rem;
+            color: #ffffff;
+            background-color: #2c5e3b;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+        .btn-primary:hover {
+            background-color: #142d1d;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+        .btn-accent {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0.75rem 1.5rem;
+            border: 1px solid transparent;
+            font-size: 1rem;
+            font-weight: 500;
+            border-radius: 0.375rem;
+            color: #ffffff;
+            background-color: #4e9f3d;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+        .btn-accent:hover {
+            background-color: #2c5e3b;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
         }
 
         /* Custom Scrollbar */

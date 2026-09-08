@@ -11,7 +11,7 @@ include 'includes/subhero.php';
 ?>
 
 <!-- Main Content Area -->
-<main class="flex-grow overflow-hidden bg-[#f5f2e9]/30">
+<main class="flex-grow overflow-hidden bg-brand-cream/30">
 
     <!-- Section 1: Who We Are -->
     <section id="who-we-are" class="py-24 bg-white relative overflow-hidden">
@@ -57,7 +57,7 @@ include 'includes/subhero.php';
     </section>
 
     <!-- Section 2: Experience / Gallery Grid -->
-    <section class="py-16 bg-[#f9fbf9] border-t border-b border-gray-100">
+    <section class="py-16 bg-brand-surface border-t border-b border-gray-100">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
                 
@@ -99,7 +99,7 @@ include 'includes/subhero.php';
             <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
                 
                 <!-- Vision Card -->
-                <div class="bg-[#f5f2e9]/40 border border-brand-primary/5 rounded-2xl p-8 space-y-4 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1 text-left relative overflow-hidden group flex flex-col justify-between">
+                <div class="bg-brand-cream/40 border border-brand-primary/5 rounded-2xl p-8 space-y-4 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1 text-left relative overflow-hidden group flex flex-col justify-between">
                     <div class="absolute top-0 right-0 -mt-4 -mr-4 w-20 h-20 bg-brand-accent/5 rounded-full filter blur-xl group-hover:scale-150 transition-transform duration-500"></div>
                     <div class="space-y-4">
                         <span class="text-brand-accent font-bold text-xs uppercase tracking-widest block">OUR</span>
@@ -112,7 +112,7 @@ include 'includes/subhero.php';
                 </div>
 
                 <!-- Mission Card -->
-                <div class="bg-[#f5f2e9]/40 border border-brand-primary/5 rounded-2xl p-8 space-y-4 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1 text-left relative overflow-hidden group flex flex-col justify-between">
+                <div class="bg-brand-cream/40 border border-brand-primary/5 rounded-2xl p-8 space-y-4 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1 text-left relative overflow-hidden group flex flex-col justify-between">
                     <div class="absolute top-0 right-0 -mt-4 -mr-4 w-20 h-20 bg-brand-accent/5 rounded-full filter blur-xl group-hover:scale-150 transition-transform duration-500"></div>
                     <div class="space-y-4">
                         <span class="text-brand-accent font-bold text-xs uppercase tracking-widest block">OUR</span>
@@ -125,7 +125,7 @@ include 'includes/subhero.php';
                 </div>
 
                 <!-- Values Card -->
-                <div class="bg-[#f5f2e9]/40 border border-brand-primary/5 rounded-2xl p-8 space-y-4 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1 text-left relative overflow-hidden group">
+                <div class="bg-brand-cream/40 border border-brand-primary/5 rounded-2xl p-8 space-y-4 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1 text-left relative overflow-hidden group">
                     <div class="absolute top-0 right-0 -mt-4 -mr-4 w-20 h-20 bg-brand-accent/5 rounded-full filter blur-xl group-hover:scale-150 transition-transform duration-500"></div>
                     <div class="space-y-4">
                         <span class="text-brand-accent font-bold text-xs uppercase tracking-widest block">OUR</span>
@@ -165,7 +165,7 @@ include 'includes/subhero.php';
     </section>
 
     <!-- Section 4: Our History (Chronology) -->
-    <section id="our-history" class="py-24 bg-[#f9fbf9] border-t border-b border-gray-100 relative overflow-hidden">
+    <section id="our-history" class="py-24 bg-brand-surface border-t border-b border-gray-100 relative overflow-hidden">
         <!-- Watermark decoration -->
         <div class="absolute right-0 bottom-10 opacity-[0.015] pointer-events-none transform translate-x-12 select-none">
             <svg class="w-96 h-96 text-brand-primary" fill="currentColor" viewBox="0 0 24 24">
@@ -295,7 +295,7 @@ include 'includes/subhero.php';
                                 <span>Landscape Consultancy & Design</span>
                                 <span class="text-brand-accent">100%</span>
                             </div>
-                            <div class="h-3 bg-[#f5f2e9] rounded-full overflow-hidden border border-brand-primary/5 p-[1px]">
+                            <div class="h-3 bg-brand-cream rounded-full overflow-hidden border border-brand-primary/5 p-[1px]">
                                 <div class="h-full bg-gradient-to-r from-brand-primary to-brand-accent rounded-full transition-all duration-1000" style="width: 100%;"></div>
                             </div>
                         </div>
@@ -306,7 +306,7 @@ include 'includes/subhero.php';
                                 <span>Turnkey Contracting & Maintenance</span>
                                 <span class="text-brand-accent">100%</span>
                             </div>
-                            <div class="h-3 bg-[#f5f2e9] rounded-full overflow-hidden border border-brand-primary/5 p-[1px]">
+                            <div class="h-3 bg-brand-cream rounded-full overflow-hidden border border-brand-primary/5 p-[1px]">
                                 <div class="h-full bg-gradient-to-r from-brand-primary to-brand-accent rounded-full transition-all duration-1000" style="width: 100%;"></div>
                             </div>
                         </div>
@@ -318,7 +318,7 @@ include 'includes/subhero.php';
     </section>
 
     <!-- Section 6: Our Leadership & Team -->
-    <section id="our-leadership" class="py-24 bg-[#f9fbf9] border-t border-gray-100 relative overflow-hidden">
+    <section id="our-leadership" class="py-24 bg-brand-surface border-t border-gray-100 relative overflow-hidden">
         <!-- Subtle leaf watermark background -->
         <div class="absolute left-0 top-1/4 opacity-[0.02] pointer-events-none transform -translate-x-12 select-none">
             <svg class="w-96 h-96 text-brand-primary" fill="currentColor" viewBox="0 0 24 24">

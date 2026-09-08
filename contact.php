@@ -11,7 +11,7 @@ include 'includes/subhero.php';
 ?>
 
 <!-- Main Content Area -->
-<main class="flex-grow overflow-hidden bg-[#f5f2e9]/20">
+<main class="flex-grow overflow-hidden bg-brand-cream/30">
 
     <!-- Section 1: Contact Info Cards -->
     <section class="py-24 bg-white relative overflow-hidden">
@@ -116,7 +116,7 @@ include 'includes/subhero.php';
     </section>
 
     <!-- Section 2: Split Layout (Form & Company Details) -->
-    <section class="py-20 bg-[#f9fbf9] border-t border-gray-100">
+    <section class="py-20 bg-brand-surface border-t border-gray-100">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-stretch">
                 

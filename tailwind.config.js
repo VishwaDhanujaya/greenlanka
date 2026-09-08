@@ -7,10 +7,12 @@ module.exports = {
         brand: {
           light: '#f4f9f4',
           subtle: '#e7f1e7',
-          accent: '#4e9f3d',      // bright green accent
-          primary: '#2c5e3b',     // main brand dark green
-          dark: '#142d1d',        // deep forest color
-          gold: '#e2b13c',        // yellow-gold accent for icons/dividers
+          surface: '#eaefe8',    // Unified alternating section separating background (darker tone)
+          cream: '#f5f2e9',      // Header & warm page backdrop
+          accent: '#4e9f3d',     // bright green accent
+          primary: '#2c5e3b',    // main brand dark green
+          dark: '#142d1d',       // deep forest color
+          gold: '#e2b13c',       // yellow-gold accent for icons/dividers
         }
       },
       fontFamily: {
